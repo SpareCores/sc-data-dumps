@@ -1,3 +1,59 @@
+## v0.12.0+20261128230736 (Nov 28, 2026)
+
+This is an automated release with 44 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46190013007
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.gn8v.4xlarge
+- Update: alicloud/ecs.gn8v.6xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.r7.2xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/c5.18xlarge
+- Update: aws/c5d.4xlarge
+- Update: aws/c5d.9xlarge
+- Update: aws/c5.large
+- Update: aws/c6gn.12xlarge
+- Update: aws/c6id.xlarge
+- Update: aws/i3.metal
+- Update: aws/m5d.16xlarge
+- Update: aws/m5d.24xlarge
+- Update: aws/m5d.2xlarge
+- Update: aws/m5d.large
+- Update: aws/m5d.metal
+- Update: aws/m5d.xlarge
+- Update: aws/m7i-flex.xlarge
+- Update: aws/m8i.4xlarge
+- Update: aws/r5d.2xlarge
+- Update: aws/r5d.4xlarge
+- Update: aws/r5d.xlarge
+- Update: aws/r8gd.16xlarge
+- Update: aws/r8gd.2xlarge
+- Update: aws/r8gd.4xlarge
+- Update: aws/r8gd.large
+- Update: aws/r8i.4xlarge
+- Update: oci/VM.Standard.A4.Ax.Flex.1-8
+- Update: vultr/vcg-l40s-16c-180g-48vram
+- Update: vultr/vcg-l40s-32c-375g-96vram
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261128193554 (Nov 28, 2026)
 
 This is an automated release with 61 new/updated/deleted resources.
