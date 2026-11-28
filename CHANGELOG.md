@@ -1,3 +1,73 @@
+## v0.12.0+20261128193554 (Nov 28, 2026)
+
+This is an automated release with 61 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46172418899
+
+
+### server
+
+- Update: alicloud/ecs.c6.6xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.ebmgn8is.32xlarge
+- Update: alicloud/ecs.g6.6xlarge
+- Update: alicloud/ecs.gn8ia.16xlarge
+- Update: alicloud/ecs.gn8ia.4xlarge
+- Update: alicloud/ecs.gn8ia.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn8is-8x.32xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfc9i.16xlarge
+- Update: alicloud/ecs.hfc9i.3xlarge
+- Update: alicloud/ecs.hfc9i.4xlarge
+- Update: alicloud/ecs.hfc9i.6xlarge
+- Update: alicloud/ecs.hfc9i.8xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfg8i.16xlarge
+- Update: alicloud/ecs.hfg8i.4xlarge
+- Update: alicloud/ecs.hfg8i.6xlarge
+- Update: alicloud/ecs.hfg8i.8xlarge
+- Update: alicloud/ecs.hfg9i.16xlarge
+- Update: alicloud/ecs.hfg9i.3xlarge
+- Update: alicloud/ecs.hfg9i.4xlarge
+- Update: alicloud/ecs.hfg9i.6xlarge
+- Update: alicloud/ecs.hfg9i.8xlarge
+- Update: alicloud/ecs.hfr9i.12xlarge
+- Update: alicloud/ecs.hfr9i.3xlarge
+- Update: alicloud/ecs.hfr9i.4xlarge
+- Update: alicloud/ecs.hfr9i.6xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: aws/c6i.16xlarge
+- Update: aws/c6i.24xlarge
+- Update: aws/c6i.large
+- Update: aws/c8gn.12xlarge
+- Update: aws/c8gn.metal-24xl
+- Update: aws/c8gn.metal-48xl
+- Update: aws/i7ie.24xlarge
+- Update: aws/i7ie.2xlarge
+- Update: aws/i7ie.48xlarge
+- Update: aws/i7ie.xlarge
+- Update: aws/m5.12xlarge
+- Update: aws/m5.16xlarge
+- Update: aws/m5.24xlarge
+- Update: aws/m5.2xlarge
+- Update: aws/m5.4xlarge
+- Update: aws/m5.metal
+- Update: aws/m5.xlarge
+- Update: aws/r5.12xlarge
+- Update: aws/r5.2xlarge
+- Update: aws/r5.8xlarge
+- Update: aws/r5.large
+- Update: aws/r5.metal
+- Update: aws/r5.xlarge
+- Update: aws/x2idn.metal
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+
 ## v0.12.0+20261128162905 (Nov 28, 2026)
 
 This is an automated release with 57 new/updated/deleted resources.
