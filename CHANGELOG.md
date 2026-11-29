@@ -1,3 +1,62 @@
+## v0.12.0+20261129084519 (Nov 29, 2026)
+
+This is an automated release with 50 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46236599332
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.gn5i-c16g1.4xlarge
+- Update: alicloud/ecs.gn5i-c16g1.8xlarge
+- Update: alicloud/ecs.gn5i-c28g1.14xlarge
+- Update: alicloud/ecs.gn5i-c2g1.large
+- Update: alicloud/ecs.gn5i-c4g1.xlarge
+- Update: alicloud/ecs.gn5i-c8g1.2xlarge
+- Update: alicloud/ecs.gn8ia.16xlarge
+- Update: alicloud/ecs.gn8ia.4xlarge
+- Update: alicloud/ecs.gn8ia.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: alicloud/ecs.u1-c1m2.3xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/i3.16xlarge
+- Update: aws/i3.2xlarge
+- Update: aws/i3.4xlarge
+- Update: aws/i3en.12xlarge
+- Update: aws/m6id.4xlarge
+- Update: aws/m6id.8xlarge
+- Update: aws/m6id.large
+- Update: aws/m6id.xlarge
+- Update: aws/m7i-flex.12xlarge
+- Update: aws/r5d.12xlarge
+- Update: aws/r8i.12xlarge
+- Update: aws/r8i.32xlarge
+- Update: aws/r8i.8xlarge
+- Update: aws/r8i.96xlarge
+- Update: aws/r8i-flex.12xlarge
+- Update: aws/r8i-flex.16xlarge
+- Update: aws/r8i-flex.2xlarge
+- Update: aws/r8i-flex.8xlarge
+- Update: aws/r8i-flex.xlarge
+- Update: aws/r8i.metal-48xl
+- Update: aws/x2iedn.24xlarge
+- Update: aws/x2iedn.2xlarge
+- Update: aws/x2iedn.4xlarge
+- Update: aws/x2iedn.8xlarge
+- Update: aws/x2iedn.xlarge
+- Update: oci/VM.Standard3.Flex.1-4
+- Update: oci/VM.Standard.A2.Flex.1-16
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+
 ## v0.12.0+20261129053512 (Nov 29, 2026)
 
 This is an automated release with 52 new/updated/deleted resources.

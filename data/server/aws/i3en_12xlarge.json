@@ -88,6 +88,7 @@
     "lahf_lm",
     "abm",
     "3dnowprefetch",
+    "cpuid_fault",
     "pti",
     "fsgsbase",
     "tsc_adjust",
@@ -118,13 +119,13 @@
     "ospke"
   ],
   "cpus": [],
-  "ecpus": 29.5,
-  "scalability": 61.46,
+  "ecpus": 29.9,
+  "scalability": 62.29,
   "hw_virt": 0,
   "memory_amount": 393216,
   "memory_amount_actual": 393216,
   "memory_generation": "DDR4",
-  "memory_speed": 3200,
+  "memory_speed": 2933,
   "memory_ecc": null,
   "accelerator_count": 0.0,
   "accelerator_memory_min": 0,
@@ -194,7 +195,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": 70.0,
+  "average_time_to_start": 27.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }
