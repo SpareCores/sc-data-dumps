@@ -1,3 +1,64 @@
+## v0.12.0+20261129053512 (Nov 29, 2026)
+
+This is an automated release with 52 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46220493744
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.ebmgn7ix.32xlarge
+- Update: alicloud/ecs.gn5i-c16g1.4xlarge
+- Update: alicloud/ecs.gn5i-c16g1.8xlarge
+- Update: alicloud/ecs.gn5i-c28g1.14xlarge
+- Update: alicloud/ecs.gn5i-c2g1.large
+- Update: alicloud/ecs.gn5i-c4g1.xlarge
+- Update: alicloud/ecs.gn5i-c8g1.2xlarge
+- Update: alicloud/ecs.gn8is-2x.8xlarge
+- Update: alicloud/ecs.gn8is-4x.16xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.gn8v.4xlarge
+- Update: alicloud/ecs.gn8v.6xlarge
+- Update: alicloud/ecs.gn9gc-8x.64xlarge
+- Update: alicloud/ecs.hfc9i.16xlarge
+- Update: alicloud/ecs.hfg9i.16xlarge
+- Update: alicloud/ecs.hfr9i.12xlarge
+- Update: alicloud/ecs.r7.2xlarge
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/c5.12xlarge
+- Update: aws/c5.2xlarge
+- Update: aws/c5.4xlarge
+- Update: aws/c5.9xlarge
+- Update: aws/c5d.18xlarge
+- Update: aws/c5d.metal
+- Update: aws/c5d.xlarge
+- Update: aws/c5.metal
+- Update: aws/c6gn.16xlarge
+- Update: aws/c6gn.8xlarge
+- Update: aws/i3.large
+- Update: aws/m5d.8xlarge
+- Update: aws/m7i-flex.12xlarge
+- Update: aws/m7i-flex.8xlarge
+- Update: aws/r5d.12xlarge
+- Update: aws/r5d.8xlarge
+- Update: aws/r7i.16xlarge
+- Update: aws/r7i.2xlarge
+- Update: aws/r7i.48xlarge
+- Update: aws/r7i.4xlarge
+- Update: aws/r7i.large
+- Update: aws/r7i.metal-24xl
+- Update: aws/r7i.xlarge
+- Update: aws/r8gd.12xlarge
+- Update: aws/r8gd.medium
+- Update: aws/r8gd.metal-24xl
+- Update: aws/r8gd.metal-48xl
+- Update: aws/r8gd.xlarge
+- Update: oci/VM.Standard.A4.Flex.16-64
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+
 ## v0.12.0+20261129015837 (Nov 29, 2026)
 
 This is an automated release with 50 new/updated/deleted resources.
