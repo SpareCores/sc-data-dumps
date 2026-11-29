@@ -1,3 +1,83 @@
+## v0.12.0+20261129160250 (Nov 29, 2026)
+
+This is an automated release with 68 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46271154523
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.ebmgn7ix.32xlarge
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.g8ise.8xlarge
+- Update: alicloud/ecs.gn5-c8g1.14xlarge
+- Update: alicloud/ecs.hfc9i.8xlarge
+- Update: alicloud/ecs.hfg6.2xlarge
+- Update: alicloud/ecs.hfg9i.8xlarge
+- Update: alicloud/ecs.hfr9i.6xlarge
+- Update: alicloud/ecs.r6a.16xlarge
+- Update: alicloud/ecs.r7.2xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/c5n.18xlarge
+- Update: aws/c5n.2xlarge
+- Update: aws/c5n.4xlarge
+- Update: aws/c5n.9xlarge
+- Update: aws/c5n.large
+- Update: aws/c5n.xlarge
+- Update: aws/c5.xlarge
+- Update: aws/c6gd.metal
+- Update: aws/c6id.12xlarge
+- Update: aws/c6id.16xlarge
+- Update: aws/c6id.24xlarge
+- Update: aws/c6id.2xlarge
+- Update: aws/c6id.32xlarge
+- Update: aws/c6id.4xlarge
+- Update: aws/c6id.8xlarge
+- Update: aws/c6id.large
+- Update: aws/c6id.metal
+- Update: aws/c7gd.metal
+- Update: aws/c8i.16xlarge
+- Update: aws/m5.large
+- Update: aws/m8i.12xlarge
+- Update: aws/m8i.16xlarge
+- Update: aws/m8i.24xlarge
+- Update: aws/m8i.2xlarge
+- Update: aws/m8i.32xlarge
+- Update: aws/m8i.48xlarge
+- Update: aws/m8i.8xlarge
+- Update: aws/m8i.96xlarge
+- Update: aws/m8i.metal-96xl
+- Update: aws/r6gd.metal
+- Update: aws/x2iedn.16xlarge
+- Update: aws/x2iedn.32xlarge
+- Update: oci/VM.Standard.E4.Flex.1-16
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261129123755 (Nov 29, 2026)
 
 This is an automated release with 63 new/updated/deleted resources.
