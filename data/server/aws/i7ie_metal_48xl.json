@@ -388,7 +388,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": 40.0,
+  "average_time_to_start": 37.5,
   "retirement_date": null,
   "status": "ACTIVE"
 }

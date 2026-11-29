@@ -1,3 +1,69 @@
+## v0.12.0+20261129195948 (Nov 29, 2026)
+
+This is an automated release with 54 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46289759004
+
+
+### server
+
+- Update: alicloud/ecs.c6.6xlarge
+- Update: alicloud/ecs.c6.8xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.g6.13xlarge
+- Update: alicloud/ecs.g6.26xlarge
+- Update: alicloud/ecs.g6.6xlarge
+- Update: alicloud/ecs.g6.8xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: alicloud/ecs.r7.xlarge
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.xlarge
+- Update: alicloud/ecs.t6-c1m4.2xlarge
+- Update: aws/c5d.2xlarge
+- Update: aws/c6gd.2xlarge
+- Update: aws/c6gd.4xlarge
+- Update: aws/c6gd.8xlarge
+- Update: aws/c6gd.large
+- Update: aws/c6gd.medium
+- Update: aws/c6gd.xlarge
+- Update: aws/c6id.12xlarge
+- Update: aws/c6id.2xlarge
+- Update: aws/c6id.4xlarge
+- Update: aws/c6id.large
+- Update: aws/c7gd.12xlarge
+- Update: aws/c7gd.16xlarge
+- Update: aws/c7gd.2xlarge
+- Update: aws/c7gd.4xlarge
+- Update: aws/c7gd.8xlarge
+- Update: aws/c7gd.large
+- Update: aws/i7ie.metal-48xl
+- Update: aws/m5.large
+- Update: aws/m8i.metal-48xl
+- Update: aws/r6gd.12xlarge
+- Update: aws/r6gd.16xlarge
+- Update: aws/r6gd.2xlarge
+- Update: aws/r6gd.4xlarge
+- Update: aws/r6gd.8xlarge
+- Update: aws/r6gd.large
+- Update: aws/r6gd.medium
+- Update: aws/r6gd.xlarge
+- Update: oci/VM.Standard3.Flex.1-8
+- Update: oci/VM.Standard.A1.Flex.4-8
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261129160250 (Nov 29, 2026)
 
 This is an automated release with 68 new/updated/deleted resources.
