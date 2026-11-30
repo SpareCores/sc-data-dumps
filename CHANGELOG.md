@@ -1,3 +1,66 @@
+## v0.12.0+20261130102231 (Nov 30, 2026)
+
+This is an automated release with 54 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46379115226
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.d1ne.14xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.g7nex.2xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.16xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.48xlarge
+- Update: alicloud/ecs.hfc6.2xlarge
+- Update: alicloud/ecs.hfc9i.6xlarge
+- Update: alicloud/ecs.hfc9i.8xlarge
+- Update: alicloud/ecs.hfg8i.6xlarge
+- Update: alicloud/ecs.hfg9i.6xlarge
+- Update: alicloud/ecs.hfg9i.8xlarge
+- Update: alicloud/ecs.hfr9i.4xlarge
+- Update: alicloud/ecs.hfr9i.6xlarge
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: aws/c8gd.12xlarge
+- Update: aws/c8gd.16xlarge
+- Update: aws/c8gd.24xlarge
+- Update: aws/c8gd.2xlarge
+- Update: aws/c8gd.48xlarge
+- Update: aws/c8gd.4xlarge
+- Update: aws/c8gd.large
+- Update: aws/c8gd.medium
+- Update: aws/c8gd.xlarge
+- Update: aws/i8ge.18xlarge
+- Update: aws/i8ge.24xlarge
+- Update: aws/i8ge.2xlarge
+- Update: aws/i8ge.3xlarge
+- Update: aws/i8ge.48xlarge
+- Update: aws/i8ge.6xlarge
+- Update: aws/i8ge.xlarge
+- Update: aws/t3a.large
+- Update: aws/t3a.medium
+- Update: aws/t3a.micro
+- Update: aws/t3a.nano
+- Update: aws/t8i.nano
+- Update: aws/x8i.12xlarge
+- Update: aws/x8i.24xlarge
+- Update: aws/x8i.2xlarge
+- Update: aws/x8i.large
+- Update: aws/x8i.xlarge
+- Update: oci/VM.Standard.A4.Flex.1-8
+- Update: upcloud/GPU-12xCPU-128GB-1xL40S
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-192GB-1xL40S
+- Update: upcloud/GPU-20xCPU-256GB-1xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-8xCPU-64GB-1xL40S
+- Update: vultr/vx1-g-64c-256g-3840s
+- Update: vultr/vx1-m-64c-512g-3840s
+
 ## v0.12.0+20261130064334 (Nov 30, 2026)
 
 This is an automated release with 72 new/updated/deleted resources.
