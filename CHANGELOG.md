@@ -1,3 +1,81 @@
+## v0.12.0+20261130132814 (Nov 30, 2026)
+
+This is an automated release with 66 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46411279424
+
+
+### server
+
+- Update: alicloud/ecs.c6.6xlarge
+- Update: alicloud/ecs.c6.8xlarge
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.c7nex.32xlarge
+- Update: alicloud/ecs.ebmg6.26xlarge
+- Update: alicloud/ecs.ebmg9ae.48xlarge
+- Update: alicloud/ecs.ebmgn8is.32xlarge
+- Update: alicloud/ecs.ebmgn8v.48xlarge
+- Update: alicloud/ecs.g6.13xlarge
+- Update: alicloud/ecs.g6.6xlarge
+- Update: alicloud/ecs.g6.8xlarge
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.16xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.48xlarge
+- Update: alicloud/ecs.hfc6.2xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfg6.2xlarge
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.sn2.13xlarge
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: alicloud/ecs.u0.c1m1.xlarge
+- Update: alicloud/ecs.u0.c1m2.xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: aws/c8gd.16xlarge
+- Update: aws/m5a.2xlarge
+- Update: aws/m5a.large
+- Update: aws/m5a.xlarge
+- Update: aws/m6a.12xlarge
+- Update: aws/m6a.16xlarge
+- Update: aws/m6a.2xlarge
+- Update: aws/m6a.32xlarge
+- Update: aws/m6a.4xlarge
+- Update: aws/m6a.8xlarge
+- Update: aws/m6a.large
+- Update: aws/m6a.metal
+- Update: aws/m6a.xlarge
+- Update: aws/r5a.16xlarge
+- Update: aws/r5a.24xlarge
+- Update: aws/r5a.4xlarge
+- Update: aws/r5a.8xlarge
+- Update: aws/r5a.large
+- Update: aws/r5a.xlarge
+- Update: aws/t3a.2xlarge
+- Update: aws/t3a.xlarge
+- Update: aws/t8i.micro
+- Update: aws/t8i.small
+- Update: aws/x1.16xlarge
+- Update: aws/x8i.32xlarge
+- Update: oci/VM.Standard3.Flex.1-16
+- Update: vultr/vx1-g-64c-256g-3840s
+- Update: vultr/vx1-m-64c-512g-3840s
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261130102231 (Nov 30, 2026)
 
 This is an automated release with 54 new/updated/deleted resources.
