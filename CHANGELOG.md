@@ -1,3 +1,55 @@
+## v0.12.0+20261130232916 (Nov 30, 2026)
+
+This is an automated release with 43 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46513497187
+
+
+### server
+
+- Update: alicloud/ecs.c6.6xlarge
+- Update: alicloud/ecs.c6.8xlarge
+- Update: alicloud/ecs.c6e.2xlarge
+- Update: alicloud/ecs.c6e.xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.g6.13xlarge
+- Update: alicloud/ecs.g6.6xlarge
+- Update: alicloud/ecs.g6.8xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: alicloud/ecs.u1-c1m2.2xlarge
+- Update: alicloud/ecs.u1-c1m2.3xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/c6a.8xlarge
+- Update: aws/c8id.metal-96xl
+- Update: aws/c9gd.medium
+- Update: aws/c9gd.xlarge
+- Update: aws/d3.2xlarge
+- Update: aws/is4gen.4xlarge
+- Update: aws/m4.xlarge
+- Update: aws/m5a.2xlarge
+- Update: aws/m5ad.xlarge
+- Update: aws/m5zn.6xlarge
+- Update: aws/r5ad.24xlarge
+- Update: aws/r5ad.xlarge
+- Update: aws/r6idn.4xlarge
+- Update: aws/r8id.16xlarge
+- Update: aws/r8id.metal-48xl
+- Update: aws/x1e.32xlarge
+- Update: oci/VM.Standard.A1.Flex.2-4
+- Update: oci/VM.Standard.A4.Flex.1-4
+- Update: oci/VM.Standard.E4.Flex.1-4
+- Update: upcloud/GPU-12xCPU-128GB-1xL40S
+- Update: upcloud/GPU-16xCPU-192GB-1xL40S
+- Update: upcloud/GPU-20xCPU-256GB-1xL40S
+- Update: upcloud/GPU-8xCPU-64GB-1xL40S
+- Update: vultr/vbm-72c-480gb-gh200-gpu
+
 ## v0.12.0+20261130200610 (Nov 30, 2026)
 
 This is an automated release with 24 new/updated/deleted resources.
