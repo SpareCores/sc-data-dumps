@@ -63,8 +63,8 @@
     "griffecli==2.4.1",
     "griffelib==2.4.1",
     "grpc-google-iam-v1==0.14.6",
-    "grpcio==1.85.4",
-    "grpcio-status==1.85.4",
+    "grpcio==1.86.0",
+    "grpcio-status==1.86.0",
     "hcloud==2.27.0",
     "httplib2==0.32.1",
     "idna==3.20",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.12.0",
-    "NEWVERSION": "v0.12.0+20261130132814",
-    "NEWVERSIONDATE": "v0.12.0+20261130132814 (Nov 30, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 66 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46411279424",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/46411279424"
+    "NEWVERSION": "v0.12.0+20261130170736",
+    "NEWVERSIONDATE": "v0.12.0+20261130170736 (Nov 30, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 58 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46446793061",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/46446793061"
   },
-  "timestamp": "2026-11-30T13:28:14Z"
+  "timestamp": "2026-11-30T17:07:36Z"
 }

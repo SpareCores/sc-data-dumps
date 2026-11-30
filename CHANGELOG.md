@@ -1,3 +1,73 @@
+## v0.12.0+20261130170736 (Nov 30, 2026)
+
+This is an automated release with 58 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46446793061
+
+
+### server
+
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.ebmg6.26xlarge
+- Update: alicloud/ecs.ebmgn8te.32xlarge
+- Update: alicloud/ecs.ebmgn8v.48xlarge
+- Update: alicloud/ecs.g6.13xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn9gc.4xlarge
+- Update: alicloud/ecs.gn9gc.8xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfg8i.3xlarge
+- Update: alicloud/ecs.hfg8i.4xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.s6-c1m2.large
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.s6-c1m4.small
+- Update: alicloud/ecs.se1.14xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+
+### database
+
+- Update: ovh/postgresql-advanced-b3-128
+- Update: ovh/postgresql-advanced-b3-16
+- Update: ovh/postgresql-advanced-b3-256
+- Update: ovh/postgresql-advanced-b3-32
+- Update: ovh/postgresql-advanced-b3-64
+- Update: ovh/postgresql-advanced-b3-8
+- Update: ovh/postgresql-business-db1-120
+- Update: ovh/postgresql-business-db1-15
+- Update: ovh/postgresql-business-db1-30
+- Update: ovh/postgresql-business-db1-4
+- Update: ovh/postgresql-business-db1-60
+- Update: ovh/postgresql-business-db1-7
+- Update: ovh/postgresql-discovery-b3-16
+- Update: ovh/postgresql-discovery-b3-32
+- Update: ovh/postgresql-discovery-b3-4
+- Update: ovh/postgresql-discovery-b3-8
+- Update: ovh/postgresql-enterprise-db1-120
+- Update: ovh/postgresql-enterprise-db1-15
+- Update: ovh/postgresql-enterprise-db1-30
+- Update: ovh/postgresql-enterprise-db1-4
+- Update: ovh/postgresql-enterprise-db1-60
+- Update: ovh/postgresql-enterprise-db1-7
+- Update: ovh/postgresql-essential-db1-15
+- Update: ovh/postgresql-essential-db1-30
+- Update: ovh/postgresql-essential-db1-4
+- Update: ovh/postgresql-essential-db1-7
+- Update: ovh/postgresql-production-b3-128
+- Update: ovh/postgresql-production-b3-16
+- Update: ovh/postgresql-production-b3-256
+- Update: ovh/postgresql-production-b3-32
+- Update: ovh/postgresql-production-b3-64
+- Update: ovh/postgresql-production-b3-8
+
 ## v0.12.0+20261130132814 (Nov 30, 2026)
 
 This is an automated release with 66 new/updated/deleted resources.
