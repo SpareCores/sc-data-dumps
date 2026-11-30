@@ -1,3 +1,87 @@
+## v0.12.0+20261130064334 (Nov 30, 2026)
+
+This is an automated release with 72 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46355549050
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.d1ne.14xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.g7nex.2xlarge
+- Update: alicloud/ecs.gn5-c8g1.14xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn9gc.4xlarge
+- Update: alicloud/ecs.gn9gc-8x.64xlarge
+- Update: alicloud/ecs.gn9gc.8xlarge
+- Update: alicloud/ecs.hfg8i.8xlarge
+- Update: alicloud/ecs.r6.3xlarge
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.se1.14xlarge
+- Update: alicloud/ecs.sn2.13xlarge
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: alicloud/ecs.u1-c1m2.3xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: aws/c5.4xlarge
+- Update: aws/c8gd.metal-48xl
+- Update: aws/i8g.12xlarge
+- Update: aws/i8g.16xlarge
+- Update: aws/i8g.24xlarge
+- Update: aws/i8g.48xlarge
+- Update: aws/i8g.4xlarge
+- Update: aws/i8g.8xlarge
+- Update: aws/i8ge.large
+- Update: aws/i8ge.metal-24xl
+- Update: aws/i8ge.metal-48xl
+- Update: aws/i8g.large
+- Update: aws/i8g.metal-48xl
+- Update: aws/i8g.xlarge
+- Update: aws/m5d.8xlarge
+- Update: aws/m6idn.12xlarge
+- Update: aws/m6idn.16xlarge
+- Update: aws/m6idn.24xlarge
+- Update: aws/m6idn.2xlarge
+- Update: aws/m6idn.4xlarge
+- Update: aws/m6idn.8xlarge
+- Update: aws/m6idn.large
+- Update: aws/m6idn.metal
+- Update: aws/m6idn.xlarge
+- Update: aws/m6in.12xlarge
+- Update: aws/m6in.16xlarge
+- Update: aws/m6in.24xlarge
+- Update: aws/m6in.2xlarge
+- Update: aws/m6in.32xlarge
+- Update: aws/m6in.4xlarge
+- Update: aws/m6in.8xlarge
+- Update: aws/m6in.large
+- Update: aws/m6in.metal
+- Update: aws/m6in.xlarge
+- Update: oci/VM.Standard1.1
+- Update: oci/VM.Standard.E4.Flex.2-8
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: vultr/vcg-l40s-16c-180g-48vram
+- Update: vultr/vcg-l40s-32c-375g-96vram
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261130031205 (Nov 30, 2026)
 
 This is an automated release with 55 new/updated/deleted resources.
