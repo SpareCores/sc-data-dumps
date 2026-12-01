@@ -1,3 +1,63 @@
+## v0.12.0+20261201034234 (Dec 01, 2026)
+
+This is an automated release with 48 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46550897143
+
+
+### server
+
+- Update: aws/c6a.2xlarge
+- Update: aws/c6a.32xlarge
+- Update: aws/c6a.large
+- Update: aws/c6a.xlarge
+- Update: aws/i7ie.48xlarge
+- Update: aws/i7ie.metal-48xl
+- Update: aws/im4gn.2xlarge
+- Update: aws/m4.xlarge
+- Update: aws/m5a.12xlarge
+- Update: aws/m5a.16xlarge
+- Update: aws/m5a.24xlarge
+- Update: aws/m5a.2xlarge
+- Update: aws/m5a.4xlarge
+- Update: aws/m5a.8xlarge
+- Update: aws/m5ad.12xlarge
+- Update: aws/m5ad.8xlarge
+- Update: aws/m5ad.xlarge
+- Update: aws/m8a.large
+- Update: aws/m8id.4xlarge
+- Update: aws/r4.16xlarge
+- Update: aws/r4.2xlarge
+- Update: aws/r4.8xlarge
+- Update: aws/r4.large
+- Update: aws/r4.xlarge
+- Update: aws/t2.large
+- Update: aws/t2.xlarge
+- Update: aws/x2iedn.16xlarge
+- Update: aws/x8i.4xlarge
+- Update: aws/x8i.metal-48xl
+- Update: oci/BM.DenseIO.E6.Ax.192
+- Update: upcloud/GPU-12xCPU-128GB-1xL40S
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-1xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-1xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-8xCPU-64GB-1xL40S
+- Update: vultr/vbm-72c-480gb-gh200-gpu
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.12.0+20261130232916 (Nov 30, 2026)
 
 This is an automated release with 43 new/updated/deleted resources.
