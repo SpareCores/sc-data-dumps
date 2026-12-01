@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "z4m",
   "vcpus": 192,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

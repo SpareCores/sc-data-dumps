@@ -13,7 +13,7 @@
   "family": "GPU Accelerated",
   "series": "NVADSA10v5",
   "vcpus": 72,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

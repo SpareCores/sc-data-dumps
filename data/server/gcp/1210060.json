@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "t2d",
   "vcpus": 60,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 60,
   "cpu_speed": null,

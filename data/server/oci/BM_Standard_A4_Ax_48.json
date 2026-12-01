@@ -11,7 +11,7 @@
   "family": "Standard",
   "series": "Standard.A4.Ax",
   "vcpus": 96,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": null,

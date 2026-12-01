@@ -11,7 +11,7 @@
   "family": "High Performance",
   "series": "vhp-amd",
   "vcpus": 8,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "SHARED",
   "cpu_cores": 4,
   "cpu_speed": 2.0,

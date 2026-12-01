@@ -11,7 +11,7 @@
   "family": "Compute Optimized",
   "series": "c6gd",
   "vcpus": 16,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 16,
   "cpu_speed": 2.5,

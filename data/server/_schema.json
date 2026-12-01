@@ -73,7 +73,7 @@
     },
     {
       "name": "hypervisor",
-      "type": "VARCHAR",
+      "type": "VARCHAR(10)",
       "nullable": true,
       "default": null,
       "comment": null

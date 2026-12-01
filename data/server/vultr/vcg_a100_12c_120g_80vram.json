@@ -11,7 +11,7 @@
   "family": "Dedicated Metal GPU",
   "series": "a100",
   "vcpus": 12,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 6,
   "cpu_speed": 2.0,

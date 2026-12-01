@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "x1",
   "vcpus": 128,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 64,
   "cpu_speed": 2.3,

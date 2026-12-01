@@ -11,7 +11,7 @@
   "family": "Compute Optimized",
   "series": "c7g",
   "vcpus": 4,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 4,
   "cpu_speed": 2.6,

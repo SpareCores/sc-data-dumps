@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "z3",
   "vcpus": 176,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 88,
   "cpu_speed": 2.7,

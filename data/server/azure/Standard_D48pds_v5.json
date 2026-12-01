@@ -13,7 +13,7 @@
   "family": "General Purpose",
   "series": "Dpdsv5",
   "vcpus": 48,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 48,
   "cpu_speed": 3.0,

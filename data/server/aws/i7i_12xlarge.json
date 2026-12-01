@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "i7i",
   "vcpus": 48,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 24,
   "cpu_speed": 3.2,

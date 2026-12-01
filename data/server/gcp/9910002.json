@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "z3",
   "vcpus": 192,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": 4.0,

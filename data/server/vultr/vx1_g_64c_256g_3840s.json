@@ -11,7 +11,7 @@
   "family": "VX1 Cloud Compute",
   "series": "vx1-g",
   "vcpus": 64,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 32,
   "cpu_speed": 2.0,
@@ -192,5 +192,5 @@
   "ipv4": 1,
   "average_time_to_start": 44.0,
   "retirement_date": null,
-  "status": "ACTIVE"
+  "status": "INACTIVE"
 }

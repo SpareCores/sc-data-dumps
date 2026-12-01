@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "t3",
   "vcpus": 2,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "BURSTABLE",
   "cpu_cores": 1,
   "cpu_speed": 2.5,

@@ -11,7 +11,7 @@
   "family": "Accelerated Computing",
   "series": "p6-b300",
   "vcpus": 192,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": 2.4,

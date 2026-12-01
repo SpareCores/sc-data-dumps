@@ -9,7 +9,7 @@
   "family": "dl1",
   "series": null,
   "vcpus": 96,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 48,
   "cpu_speed": 3.0,

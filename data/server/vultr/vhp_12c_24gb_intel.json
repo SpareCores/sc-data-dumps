@@ -11,7 +11,7 @@
   "family": "High Performance",
   "series": "vhp-intel",
   "vcpus": 12,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "SHARED",
   "cpu_cores": 6,
   "cpu_speed": 2.0,

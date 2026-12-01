@@ -11,7 +11,7 @@
   "family": "Bare Metal SSD",
   "series": null,
   "vcpus": 12,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 6,
   "cpu_speed": 3.5,

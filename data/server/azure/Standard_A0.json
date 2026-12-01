@@ -9,7 +9,7 @@
   "family": "A0_A7",
   "series": null,
   "vcpus": 1,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

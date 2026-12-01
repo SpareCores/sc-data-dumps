@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "m1",
   "vcpus": 160,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 80,
   "cpu_speed": 2.2,

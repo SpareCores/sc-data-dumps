@@ -11,7 +11,7 @@
   "family": "Accelerated Computing",
   "series": "trn2u",
   "vcpus": 192,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": 3.5,

@@ -11,7 +11,7 @@
   "family": "Compute Optimized",
   "series": "c8g",
   "vcpus": 64,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 64,
   "cpu_speed": 2.8,

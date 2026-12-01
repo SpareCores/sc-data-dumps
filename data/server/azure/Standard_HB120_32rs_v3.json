@@ -13,7 +13,7 @@
   "family": "High Performance Computing",
   "series": "HBv3",
   "vcpus": 32,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

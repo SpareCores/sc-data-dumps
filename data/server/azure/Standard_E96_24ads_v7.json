@@ -13,7 +13,7 @@
   "family": "Memory Optimized",
   "series": "Eadsv7",
   "vcpus": 24,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 12,
   "cpu_speed": 4.5,

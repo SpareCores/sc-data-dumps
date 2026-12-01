@@ -11,7 +11,7 @@
   "family": "Cost Optimized",
   "series": "cax",
   "vcpus": 2,
-  "hypervisor": "QEMU",
+  "hypervisor": "KVM",
   "cpu_allocation": "SHARED",
   "cpu_cores": 2,
   "cpu_speed": 2.0,

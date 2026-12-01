@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "r7gd",
   "vcpus": 48,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 48,
   "cpu_speed": 2.6,

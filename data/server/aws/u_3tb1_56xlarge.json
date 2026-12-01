@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "u-3tb1",
   "vcpus": 224,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 112,
   "cpu_speed": 2.1,

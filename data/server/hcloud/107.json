@@ -9,7 +9,7 @@
   "family": "cx",
   "series": null,
   "vcpus": 16,
-  "hypervisor": "QEMU",
+  "hypervisor": "KVM",
   "cpu_allocation": "SHARED",
   "cpu_cores": 16,
   "cpu_speed": 2.0,

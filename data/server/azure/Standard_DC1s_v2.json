@@ -9,7 +9,7 @@
   "family": "DCSv2",
   "series": null,
   "vcpus": 1,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 1,
   "cpu_speed": 3.7,

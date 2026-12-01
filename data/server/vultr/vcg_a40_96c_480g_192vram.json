@@ -11,7 +11,7 @@
   "family": "Dedicated Metal GPU",
   "series": "a40",
   "vcpus": 96,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 48,
   "cpu_speed": 2.8,

@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "x8aedz",
   "vcpus": 12,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 12,
   "cpu_speed": 5.0,

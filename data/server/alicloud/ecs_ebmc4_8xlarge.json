@@ -11,7 +11,7 @@
   "family": "ECS Bare Metal",
   "series": "ecs.ebmc4",
   "vcpus": 32,
-  "hypervisor": "KVM",
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

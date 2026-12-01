@@ -11,7 +11,7 @@
   "family": "Network Optimized",
   "series": "c4n",
   "vcpus": 48,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 24,
   "cpu_speed": 2.3,

@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "m6a",
   "vcpus": 8,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 4,
   "cpu_speed": 3.6,

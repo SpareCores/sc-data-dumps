@@ -11,7 +11,7 @@
   "family": "Standard",
   "series": "Standard.E4",
   "vcpus": 256,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 128,
   "cpu_speed": 2.55,

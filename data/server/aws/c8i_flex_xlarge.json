@@ -11,7 +11,7 @@
   "family": "Compute Optimized",
   "series": "c8i-flex",
   "vcpus": 4,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "BURSTABLE",
   "cpu_cores": 2,
   "cpu_speed": 3.9,

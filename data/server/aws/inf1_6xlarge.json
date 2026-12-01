@@ -11,7 +11,7 @@
   "family": "Accelerated Computing",
   "series": "inf1",
   "vcpus": 24,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 12,
   "cpu_speed": 2.5,

@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "m8in",
   "vcpus": 192,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": 3.9,

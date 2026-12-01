@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "r8gn",
   "vcpus": 192,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 192,
   "cpu_speed": 2.7,

@@ -9,7 +9,7 @@
   "family": "p2",
   "series": null,
   "vcpus": 32,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 16,
   "cpu_speed": 2.3,

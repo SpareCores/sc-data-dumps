@@ -15,7 +15,7 @@
   "family": "Standard",
   "series": "Standard.E5",
   "vcpus": 64,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 32,
   "cpu_speed": 2.3,

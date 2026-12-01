@@ -9,7 +9,7 @@
   "family": "StandardNVADSA10v5",
   "series": null,
   "vcpus": 4,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

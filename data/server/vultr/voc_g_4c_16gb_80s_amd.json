@@ -11,7 +11,7 @@
   "family": "Optimized Cloud Compute",
   "series": "voc-g",
   "vcpus": 4,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 2,
   "cpu_speed": 2.0,

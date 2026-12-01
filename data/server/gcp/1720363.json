@@ -11,7 +11,7 @@
   "family": "GPU Machines",
   "series": "a3",
   "vcpus": 104,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 52,
   "cpu_speed": 2.7,

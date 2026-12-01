@@ -11,7 +11,7 @@
   "family": "Optimized",
   "series": "Optimized3",
   "vcpus": 72,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 36,
   "cpu_speed": 3.0,

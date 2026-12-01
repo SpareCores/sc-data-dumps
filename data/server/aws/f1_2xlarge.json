@@ -9,7 +9,7 @@
   "family": "f1",
   "series": null,
   "vcpus": 8,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 4,
   "cpu_speed": 2.3,

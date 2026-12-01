@@ -11,7 +11,7 @@
   "family": "a1",
   "series": null,
   "vcpus": 1,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 1,
   "cpu_speed": 2.3,

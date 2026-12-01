@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "i3",
   "vcpus": 64,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 32,
   "cpu_speed": 2.3,

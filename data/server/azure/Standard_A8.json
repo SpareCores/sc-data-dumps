@@ -9,7 +9,7 @@
   "family": "A8_A11",
   "series": null,
   "vcpus": 8,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

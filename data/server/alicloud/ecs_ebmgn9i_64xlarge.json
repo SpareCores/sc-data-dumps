@@ -11,7 +11,7 @@
   "family": "Compute Optimized with GPU",
   "series": "ecs.ebmgn9i",
   "vcpus": 256,
-  "hypervisor": "KVM",
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": 3.3,

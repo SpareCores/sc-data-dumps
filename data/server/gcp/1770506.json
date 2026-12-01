@@ -11,7 +11,7 @@
   "family": "Network Optimized",
   "series": "m4n",
   "vcpus": 2,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

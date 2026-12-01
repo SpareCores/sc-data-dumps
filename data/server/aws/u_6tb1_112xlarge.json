@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "u-6tb1",
   "vcpus": 448,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 224,
   "cpu_speed": 2.1,

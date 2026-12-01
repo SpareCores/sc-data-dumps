@@ -11,7 +11,7 @@
   "family": "Compute Optimized",
   "series": "c1",
   "vcpus": 2,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 2,
   "cpu_speed": 1.8,

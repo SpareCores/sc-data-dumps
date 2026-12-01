@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "u7in-24tb",
   "vcpus": 896,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 448,
   "cpu_speed": 1.9,

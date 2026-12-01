@@ -11,7 +11,7 @@
   "family": "Bare Metal NVMe",
   "series": null,
   "vcpus": 16,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 8,
   "cpu_speed": 3.9,

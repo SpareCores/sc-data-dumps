@@ -13,7 +13,7 @@
   "family": "General Purpose",
   "series": "Daldsv7",
   "vcpus": 128,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 64,
   "cpu_speed": 4.5,

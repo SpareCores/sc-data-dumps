@@ -11,7 +11,7 @@
   "family": "Accelerated Computing",
   "series": "g4dn",
   "vcpus": 4,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 2,
   "cpu_speed": 2.5,

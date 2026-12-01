@@ -9,7 +9,7 @@
   "family": "g3",
   "series": null,
   "vcpus": 16,
-  "hypervisor": "xen",
+  "hypervisor": "XEN",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 8,
   "cpu_speed": 2.7,

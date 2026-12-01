@@ -11,7 +11,7 @@
   "family": "High Frequency Compute",
   "series": "vhf",
   "vcpus": 3,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "SHARED",
   "cpu_cores": 3,
   "cpu_speed": 2.0,

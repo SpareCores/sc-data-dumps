@@ -11,7 +11,7 @@
   "family": "Standard",
   "series": "Standard4.Ax",
   "vcpus": 240,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 120,
   "cpu_speed": 3.9,

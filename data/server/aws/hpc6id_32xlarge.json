@@ -11,7 +11,7 @@
   "family": "High Performance Computing",
   "series": "hpc6id",
   "vcpus": 64,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 64,
   "cpu_speed": 3.5,

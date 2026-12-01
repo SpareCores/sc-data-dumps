@@ -9,7 +9,7 @@
   "family": "u-24tb1",
   "series": null,
   "vcpus": 448,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 224,
   "cpu_speed": 2.7,

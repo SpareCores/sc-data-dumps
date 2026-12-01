@@ -11,7 +11,7 @@
   "family": "Storage Optimized",
   "series": "i8ge",
   "vcpus": 24,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 24,
   "cpu_speed": 2.8,

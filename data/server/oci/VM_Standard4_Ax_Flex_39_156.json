@@ -15,7 +15,7 @@
   "family": "Standard",
   "series": "Standard4.Ax",
   "vcpus": 78,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 39,
   "cpu_speed": 3.9,

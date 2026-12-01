@@ -11,7 +11,7 @@
   "family": "Standard",
   "series": "Standard2",
   "vcpus": 16,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 8,
   "cpu_speed": 2.0,

@@ -15,7 +15,7 @@
   "family": "Standard",
   "series": "Standard.A4",
   "vcpus": 2,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 2,
   "cpu_speed": 3.6,

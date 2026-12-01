@@ -13,7 +13,7 @@
   "family": "Memory Optimized",
   "series": "ECasv5",
   "vcpus": 64,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 32,
   "cpu_speed": null,

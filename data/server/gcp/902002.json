@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "n2",
   "vcpus": 2,
-  "hypervisor": null,
+  "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 1,
   "cpu_speed": 2.8,

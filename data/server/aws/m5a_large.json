@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "m5a",
   "vcpus": 2,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 1,
   "cpu_speed": 2.5,

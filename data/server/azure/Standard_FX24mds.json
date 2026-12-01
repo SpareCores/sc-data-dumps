@@ -13,7 +13,7 @@
   "family": "Compute Optimized",
   "series": "FXMDVS",
   "vcpus": 24,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,

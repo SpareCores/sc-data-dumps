@@ -11,7 +11,7 @@
   "family": "Accelerated Computing",
   "series": "trn2",
   "vcpus": 12,
-  "hypervisor": "nitro",
+  "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 6,
   "cpu_speed": 3.5,

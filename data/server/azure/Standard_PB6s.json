@@ -13,7 +13,7 @@
   "family": "FPGA Accelerated",
   "series": "PBS",
   "vcpus": 6,
-  "hypervisor": "Microsoft Hyper-V",
+  "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": null,
   "cpu_speed": null,
