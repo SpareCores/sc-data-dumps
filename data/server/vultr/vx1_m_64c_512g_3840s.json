@@ -192,5 +192,5 @@
   "ipv4": 1,
   "average_time_to_start": 50.0,
   "retirement_date": null,
-  "status": "INACTIVE"
+  "status": "ACTIVE"
 }
