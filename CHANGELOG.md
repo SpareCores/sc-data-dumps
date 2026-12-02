@@ -1,3 +1,51 @@
+## v0.13.0+20261202232753 (Dec 02, 2026)
+
+This is an automated release with 39 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46971033042
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.d1.8xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.g7.3xlarge
+- Update: alicloud/ecs.gn8v.4xlarge
+- Update: alicloud/ecs.gn8v.6xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/c1.xlarge
+- Update: aws/i4g.16xlarge
+- Update: aws/i4g.2xlarge
+- Update: aws/i4g.4xlarge
+- Update: aws/i4g.8xlarge
+- Update: aws/i4g.large
+- Update: aws/i4g.xlarge
+- Update: aws/is4gen.8xlarge
+- Update: aws/m1.large
+- Update: aws/m1.xlarge
+- Update: aws/m2.2xlarge
+- Update: aws/m2.4xlarge
+- Update: aws/m2.xlarge
+- Update: aws/m5n.12xlarge
+- Update: aws/m5n.16xlarge
+- Update: aws/m5n.2xlarge
+- Update: aws/m5n.4xlarge
+- Update: aws/m5n.8xlarge
+- Update: aws/m5n.large
+- Update: aws/m5n.xlarge
+- Update: aws/m8id.metal-96xl
+- Update: aws/r8ib.96xlarge
+- Update: aws/r8ib.metal-48xl
+- Update: aws/r8ib.metal-96xl
+- Update: aws/r8idb.96xlarge
+- Update: aws/x8g.metal-24xl
+- Update: oci/VM.Standard.E4.Flex.4-16
+
 ## v0.13.0+20261202192854 (Dec 02, 2026)
 
 This is an automated release with 261 new/updated/deleted resources.
