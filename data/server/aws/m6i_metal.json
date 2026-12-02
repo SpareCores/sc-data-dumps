@@ -11,7 +11,7 @@
   "family": "General Purpose",
   "series": "m6i",
   "vcpus": 128,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 64,
   "cpu_speed": 3.5,
@@ -209,10 +209,12 @@
     "standard",
     "gp2",
     "gp3",
+    "gp3a",
     "st1",
     "sc1",
     "io1",
-    "io2"
+    "io2",
+    "io2a"
   ],
   "network_speed_baseline": 50.0,
   "network_speed_max": 50.0,

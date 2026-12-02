@@ -1,0 +1,12 @@
+{
+  "vendor_id": "aws",
+  "storage_id": "gp3a",
+  "name": "General Purpose",
+  "description": "SSD-backed",
+  "storage_type": "SSD",
+  "max_iops": 80000,
+  "max_throughput": 2097,
+  "min_size": 1,
+  "max_size": 70369,
+  "status": "ACTIVE"
+}

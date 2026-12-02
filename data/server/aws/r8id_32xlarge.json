@@ -198,10 +198,12 @@
     "standard",
     "gp2",
     "gp3",
+    "gp3a",
     "st1",
     "sc1",
     "io1",
-    "io2"
+    "io2",
+    "io2a"
   ],
   "network_speed_baseline": 50.0,
   "network_speed_max": 50.0,
@@ -210,7 +212,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": null,
+  "average_time_to_start": 44.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }

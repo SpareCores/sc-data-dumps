@@ -75,10 +75,12 @@
     "standard",
     "gp2",
     "gp3",
+    "gp3a",
     "st1",
     "sc1",
     "io1",
-    "io2"
+    "io2",
+    "io2a"
   ],
   "network_speed_baseline": 200.0,
   "network_speed_max": 200.0,

@@ -11,7 +11,7 @@
   "family": "Memory Optimized",
   "series": "r8gd",
   "vcpus": 96,
-  "hypervisor": null,
+  "hypervisor": "BARE_METAL",
   "cpu_allocation": "DEDICATED",
   "cpu_cores": 96,
   "cpu_speed": 2.8,
@@ -129,10 +129,12 @@
     "standard",
     "gp2",
     "gp3",
+    "gp3a",
     "st1",
     "sc1",
     "io1",
-    "io2"
+    "io2",
+    "io2a"
   ],
   "network_speed_baseline": 40.0,
   "network_speed_max": 40.0,

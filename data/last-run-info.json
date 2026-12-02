@@ -65,7 +65,7 @@
     "grpc-google-iam-v1==0.14.6",
     "grpcio==1.86.0",
     "grpcio-status==1.86.0",
-    "hcloud==2.27.0",
+    "hcloud==2.28.0",
     "httplib2==0.32.1",
     "idna==3.20",
     "iniconfig==2.3.1",
@@ -135,7 +135,7 @@
     "setuptools==79.0.1",
     "shellingham==1.5.4",
     "six==1.17.0",
-    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@2711f5cd0646f79774c2e4bde657cb69e7374258",
+    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@9fdecd80f95c6aa2e21aba68f77c482d4c7e810a",
     "sqlalchemy==2.0.58",
     "sqlmodel==0.0.44",
     "tinycss2==1.5.1",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.0",
-    "NEWVERSION": "v0.13.0+20261202091830",
-    "NEWVERSIONDATE": "v0.13.0+20261202091830 (Dec 02, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 34 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46835669420",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/46835669420"
+    "NEWVERSION": "v0.13.0+20261202130629",
+    "NEWVERSIONDATE": "v0.13.0+20261202130629 (Dec 02, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 1481 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/46864852396",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/46864852396"
   },
-  "timestamp": "2026-12-02T09:18:30Z"
+  "timestamp": "2026-12-02T13:06:29Z"
 }
