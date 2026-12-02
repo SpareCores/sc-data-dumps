@@ -11,7 +11,7 @@
   "display_name": "ND128isr_GB300_v6",
   "description": "NDISRGB300V6 family [Isolated] [Premium Storage capable] [RDMA capable] [Intel processor] 128 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NDISRGB300V6",
+  "series": "ND-GB300-v6",
   "vcpus": 128,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

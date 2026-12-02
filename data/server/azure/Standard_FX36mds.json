@@ -11,7 +11,7 @@
   "display_name": "FX36mds",
   "description": "FXMDVS family [Memory Intensive] [Local Disk] [Premium Storage capable] [Intel processor] 36 vCPUs",
   "family": "Compute Optimized",
-  "series": "FXMDVS",
+  "series": "FX",
   "vcpus": 36,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

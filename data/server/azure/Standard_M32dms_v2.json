@@ -11,7 +11,7 @@
   "display_name": "M32dms_v2",
   "description": "MDSMediumMemoryv2 family [Local Disk] [Memory Intensive] [Premium Storage capable] [Intel processor] 32 vCPUs",
   "family": "Memory Optimized",
-  "series": "Mdsv2",
+  "series": "Mdsv2 Medium Memory",
   "vcpus": 32,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

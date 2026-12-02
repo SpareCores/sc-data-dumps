@@ -11,7 +11,7 @@
   "display_name": "ND40rs_v2",
   "description": "NDSv2 family [RDMA capable] [Premium Storage capable] [Intel processor] 40 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NDSv2",
+  "series": "NDv2",
   "vcpus": 40,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

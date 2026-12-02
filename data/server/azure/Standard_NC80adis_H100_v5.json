@@ -11,7 +11,7 @@
   "display_name": "NC80adis_H100_v5",
   "description": "NCadsH100v5 family [AMD processor] [Local Disk] [Isolated] [Premium Storage capable] 80 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NCadsH100v5",
+  "series": "NCads_H100_v5",
   "vcpus": 80,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

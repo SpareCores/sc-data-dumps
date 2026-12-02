@@ -11,7 +11,7 @@
   "display_name": "DS1_v2",
   "description": "DSv2 family [Intel processor] 1 vCPU",
   "family": "General Purpose",
-  "series": "DSv2",
+  "series": "Dsv2",
   "vcpus": 1,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

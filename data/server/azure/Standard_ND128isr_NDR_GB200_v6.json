@@ -11,7 +11,7 @@
   "display_name": "ND128isr_NDR_GB200_v6",
   "description": "NDISRGB200V6NDR family [Isolated] [Premium Storage capable] [RDMA capable] [Intel processor] 128 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NDISRGB200V6NDR",
+  "series": "ND-GB200-v6",
   "vcpus": 128,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

@@ -11,7 +11,7 @@
   "display_name": "NG32adms_V620_v1",
   "description": "NGADSV620v1 family [AMD processor] [Local Disk] [Memory Intensive] [Premium Storage capable] 32 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NGADSV620v1",
+  "series": "NGads_V620",
   "vcpus": 32,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

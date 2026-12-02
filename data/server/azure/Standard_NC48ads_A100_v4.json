@@ -11,7 +11,7 @@
   "display_name": "NC48ads_A100_v4",
   "description": "NCADSA100v4 family [AMD processor] [Local Disk] [Premium Storage capable] 48 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NCADSA100v4",
+  "series": "NC_A100_v4",
   "vcpus": 48,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

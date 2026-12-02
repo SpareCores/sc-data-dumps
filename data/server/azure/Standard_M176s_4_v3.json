@@ -11,7 +11,7 @@
   "display_name": "M176s_4_v3",
   "description": "MSMediumMemoryv3 family [Premium Storage capable] [Intel processor] 176 vCPUs",
   "family": "Memory Optimized",
-  "series": "Msv3",
+  "series": "Msv3 Medium Memory",
   "vcpus": 176,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

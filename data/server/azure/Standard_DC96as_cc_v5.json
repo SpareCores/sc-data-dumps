@@ -11,7 +11,7 @@
   "display_name": "DC96as_cc_v5",
   "description": "DCACCV5 family [AMD processor] [Premium Storage capable] 96 vCPUs",
   "family": "General Purpose",
-  "series": "DCACCV5",
+  "series": "DCas_cc_v5",
   "vcpus": 96,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

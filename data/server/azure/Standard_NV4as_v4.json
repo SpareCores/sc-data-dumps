@@ -11,7 +11,7 @@
   "display_name": "NV4as_v4",
   "description": "NVSv4 family [AMD processor] [Premium Storage capable] 4 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NVSv4",
+  "series": "NVv4",
   "vcpus": 4,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

@@ -11,7 +11,7 @@
   "display_name": "B1ms",
   "description": "BS family [Memory Intensive] [Premium Storage capable] [Intel processor] 1 vCPU",
   "family": "General Purpose",
-  "series": "Bs",
+  "series": "Bv1",
   "vcpus": 1,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "BURSTABLE",

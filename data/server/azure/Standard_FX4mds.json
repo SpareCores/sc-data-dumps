@@ -11,7 +11,7 @@
   "display_name": "FX4mds",
   "description": "FXMDVS family [Memory Intensive] [Local Disk] [Premium Storage capable] [Intel processor] 4 vCPUs",
   "family": "Compute Optimized",
-  "series": "FXMDVS",
+  "series": "FX",
   "vcpus": 4,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

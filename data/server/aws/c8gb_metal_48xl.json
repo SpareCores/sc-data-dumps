@@ -74,8 +74,8 @@
     "bti"
   ],
   "cpus": [],
-  "ecpus": null,
-  "scalability": null,
+  "ecpus": 184.2,
+  "scalability": 95.94,
   "hw_virt": 1,
   "memory_amount": 393216,
   "memory_amount_actual": 393216,

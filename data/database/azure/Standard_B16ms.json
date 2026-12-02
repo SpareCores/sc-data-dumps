@@ -9,7 +9,7 @@
   "display_name": "B16ms",
   "description": "PostgreSQL Burstable (16 vCPUs, 64 GB RAM)",
   "family": "Burstable",
-  "series": "Bs",
+  "series": "Bv1",
   "server_id": "Standard_B16ms",
   "vcpus": 16,
   "memory_amount": 65536,

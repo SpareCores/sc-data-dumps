@@ -11,7 +11,7 @@
   "display_name": "NV12s_v3",
   "description": "NVSv3 family [Premium Storage capable] [Intel processor] 12 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NVSv3",
+  "series": "NVv3",
   "vcpus": 12,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

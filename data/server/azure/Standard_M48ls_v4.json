@@ -11,7 +11,7 @@
   "display_name": "M48ls_v4",
   "description": "MSMediumMemoryv4 family [Low Memory] [Premium Storage capable] [Intel processor] 48 vCPUs",
   "family": "Memory Optimized",
-  "series": "Msv4",
+  "series": "Msv4 Medium Memory",
   "vcpus": 48,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

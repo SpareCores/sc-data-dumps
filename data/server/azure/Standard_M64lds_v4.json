@@ -11,7 +11,7 @@
   "display_name": "M64lds_v4",
   "description": "MDSMediumMemoryv4 family [Low Memory] [Local Disk] [Premium Storage capable] [Intel processor] 64 vCPUs",
   "family": "Memory Optimized",
-  "series": "Mdsv4",
+  "series": "Mdsv4 Medium Memory",
   "vcpus": 64,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

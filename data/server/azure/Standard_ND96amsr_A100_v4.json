@@ -11,7 +11,7 @@
   "display_name": "ND96amsr_A100_v4",
   "description": " NDAMSv4_A100 family [AMD processor] [Memory Intensive] [Premium Storage capable] [RDMA capable] 96 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NDAMSv4_A100",
+  "series": "NDm_A100_v4",
   "vcpus": 96,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

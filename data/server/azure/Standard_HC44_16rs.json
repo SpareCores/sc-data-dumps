@@ -11,7 +11,7 @@
   "display_name": "HC44-16rs",
   "description": "HCS family [RDMA capable] [Premium Storage capable] [Intel processor] 44 vCPUs",
   "family": "High Performance Computing",
-  "series": "HCS",
+  "series": "HC",
   "vcpus": 16,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

@@ -11,7 +11,7 @@
   "display_name": "M192idms_v2",
   "description": "MIDSMediumMemoryv2 family [Isolated] [Local Disk] [Memory Intensive] [Premium Storage capable] [Intel processor] 192 vCPUs",
   "family": "Memory Optimized",
-  "series": "Mdsv2",
+  "series": "Mdsv2 Medium Memory",
   "vcpus": 192,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

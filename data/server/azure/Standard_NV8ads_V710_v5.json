@@ -11,7 +11,7 @@
   "display_name": "NV8ads_V710_v5",
   "description": "NVadsV710v5 family [AMD processor] [Local Disk] [Premium Storage capable] 8 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NVadsV710v5",
+  "series": "NVads-V710-v5",
   "vcpus": 8,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

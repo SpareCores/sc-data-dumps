@@ -11,7 +11,7 @@
   "display_name": "EC4ads_cc_v5",
   "description": "ECADCCV5 family [AMD processor] [Local Disk] [Premium Storage capable] 4 vCPUs",
   "family": "Memory Optimized",
-  "series": "ECADCCV5",
+  "series": "ECads_cc_v5",
   "vcpus": 4,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

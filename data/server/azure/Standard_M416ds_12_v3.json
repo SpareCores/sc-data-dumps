@@ -11,7 +11,7 @@
   "display_name": "M416ds_12_v3",
   "description": "MDSHighMemoryv3 family [Local Disk] [Premium Storage capable] [Intel processor] 416 vCPUs",
   "family": "Memory Optimized",
-  "series": "Mdsv3",
+  "series": "Mdsv3 High Memory",
   "vcpus": 416,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

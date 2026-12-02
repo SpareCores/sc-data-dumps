@@ -11,7 +11,7 @@
   "display_name": "NC6s_v3",
   "description": "NCSv3 family [Premium Storage capable] [Intel processor] 6 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NCSv3",
+  "series": "NCv3",
   "vcpus": 6,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

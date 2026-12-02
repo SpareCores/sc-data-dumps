@@ -11,7 +11,7 @@
   "display_name": "B2ms",
   "description": "BS family [Memory Intensive] [Premium Storage capable] [Intel processor] 2 vCPUs",
   "family": "General Purpose",
-  "series": "Bs",
+  "series": "Bv1",
   "vcpus": 2,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "BURSTABLE",

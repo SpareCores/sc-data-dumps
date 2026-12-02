@@ -11,7 +11,7 @@
   "display_name": "M416s_6_v3",
   "description": "MSHighMemoryv3 family [Premium Storage capable] [Intel processor] 416 vCPUs",
   "family": "Memory Optimized",
-  "series": "Msv3",
+  "series": "Msv3 High Memory",
   "vcpus": 416,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

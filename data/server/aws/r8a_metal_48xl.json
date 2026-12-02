@@ -105,6 +105,7 @@
     "bpext",
     "perfctr_llc",
     "mwaitx",
+    "cpuid_fault",
     "cpb",
     "cat_l3",
     "cdp_l3",
@@ -115,6 +116,7 @@
     "ibrs",
     "ibpb",
     "stibp",
+    "ibrs_enhanced",
     "vmmcall",
     "fsgsbase",
     "tsc_adjust",
@@ -146,7 +148,6 @@
     "cqm_occup_llc",
     "cqm_mbm_total",
     "cqm_mbm_local",
-    "user_shstk",
     "avx_vnni",
     "avx512_bf16",
     "clzero",
@@ -243,7 +244,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": null,
+  "average_time_to_start": 113.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }

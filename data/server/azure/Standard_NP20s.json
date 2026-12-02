@@ -11,7 +11,7 @@
   "display_name": "NP20s",
   "description": "NPS family [Premium Storage capable] [Intel processor] 20 vCPUs",
   "family": "FPGA Accelerated",
-  "series": "NPS",
+  "series": "NP",
   "vcpus": 20,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

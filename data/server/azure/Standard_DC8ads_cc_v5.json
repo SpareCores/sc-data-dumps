@@ -11,7 +11,7 @@
   "display_name": "DC8ads_cc_v5",
   "description": "DCADCCV5 family [AMD processor] [Local Disk] [Premium Storage capable] 8 vCPUs",
   "family": "General Purpose",
-  "series": "DCADCCV5",
+  "series": "DCads_cc_v5",
   "vcpus": 8,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",

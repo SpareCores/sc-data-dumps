@@ -11,7 +11,7 @@
   "display_name": "ND96isr_H100_v5",
   "description": "NDSH100v5 family [Isolated] [Premium Storage capable] [RDMA capable] [Intel processor] 96 vCPUs",
   "family": "GPU Accelerated",
-  "series": "NDSH100v5",
+  "series": "ND-H100-v5",
   "vcpus": 96,
   "hypervisor": "HYPER_V",
   "cpu_allocation": "DEDICATED",
