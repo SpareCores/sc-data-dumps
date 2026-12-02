@@ -1,0 +1,13 @@
+{
+  "vendor_id": "alicloud",
+  "database_storage_id": "cloud_essd2-ha",
+  "name": "ESSD PL2 (High-availability Edition)",
+  "description": "Enterprise SSD with performance level 2 for RDS High-availability Edition.",
+  "scope": "DATA",
+  "redundancy": null,
+  "min_size": 537,
+  "max_size": 68719,
+  "max_iops": 100000,
+  "max_throughput": 750,
+  "status": "ACTIVE"
+}

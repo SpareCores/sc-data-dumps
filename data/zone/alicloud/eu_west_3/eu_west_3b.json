@@ -1,0 +1,9 @@
+{
+  "vendor_id": "alicloud",
+  "region_id": "eu-west-3",
+  "zone_id": "eu-west-3b",
+  "name": "Amsterdam Zone B",
+  "api_reference": "eu-west-3b",
+  "display_name": "Amsterdam Zone B",
+  "status": "ACTIVE"
+}

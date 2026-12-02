@@ -1,0 +1,67 @@
+{
+  "vendor_id": "alicloud",
+  "database_id": "pg.n4e.4c.xc",
+  "name": "pg.n4e.4c.xc",
+  "api_reference": "pg.n4e.4c.xc",
+  "api_reference_object": {
+    "engine": "PostgreSQL",
+    "instance_type": "pg.n4e.4c.xc",
+    "category": "cluster"
+  },
+  "display_name": "pg.n4e.4c.xc",
+  "description": "General Purpose Cluster Edition (4 vCPUs, 16 GiB RAM, ARM)",
+  "family": "General Purpose",
+  "series": "pg.n4e",
+  "server_id": null,
+  "vcpus": 4,
+  "memory_amount": 16384,
+  "engine": "POSTGRESQL",
+  "wire_protocol": "POSTGRESQL",
+  "engine_versions": [
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "auto_upgrade_versions": 1,
+  "ha": [
+    "multi-zone",
+    "single-zone"
+  ],
+  "ha_strategy": [
+    "readable-cluster"
+  ],
+  "max_read_replicas": 8,
+  "custom_config": 1,
+  "custom_extensions": 1,
+  "storage_size": 0,
+  "storage_extra_min": 11,
+  "storage_extra_max": 68719,
+  "storage_extra_autosize": 1,
+  "compatible_storage_ids": [
+    "cloud_essd-cluster",
+    "cloud_essd2-cluster",
+    "cloud_essd3-cluster",
+    "cloud_auto-cluster"
+  ],
+  "disk_encryption": 1,
+  "scheduled_backups": 1,
+  "continuous_backups": 730,
+  "connection_pool": 0,
+  "system_monitoring": 1,
+  "database_monitoring": 1,
+  "autotuning_advice": null,
+  "autotuning_apply": null,
+  "sla": null,
+  "security_features": [
+    "ip-filtering",
+    "private-network",
+    "identity-based-auth",
+    "client-cert-auth",
+    "enforced-tls",
+    "audit-logging"
+  ],
+  "retirement_date": null,
+  "status": "ACTIVE"
+}

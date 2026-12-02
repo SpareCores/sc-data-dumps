@@ -1,0 +1,13 @@
+{
+  "vendor_id": "alicloud",
+  "database_storage_id": "cloud_essd-cluster",
+  "name": "ESSD PL1 (Cluster Edition)",
+  "description": "Enterprise SSD with performance level 1 for RDS Cluster Edition. Priced for 2 nodes, each with its own disk.",
+  "scope": "DATA",
+  "redundancy": null,
+  "min_size": 21,
+  "max_size": 68719,
+  "max_iops": 50000,
+  "max_throughput": 350,
+  "status": "ACTIVE"
+}

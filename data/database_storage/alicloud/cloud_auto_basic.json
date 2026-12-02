@@ -1,0 +1,13 @@
+{
+  "vendor_id": "alicloud",
+  "database_storage_id": "cloud_auto-basic",
+  "name": "Premium ESSD (Basic Edition)",
+  "description": "Premium ESSD with the baseline performance of ESSD PL1, and optional I/O burst billed separately for RDS Basic Edition.",
+  "scope": "DATA",
+  "redundancy": null,
+  "min_size": 11,
+  "max_size": 68719,
+  "max_iops": 50000,
+  "max_throughput": 350,
+  "status": "ACTIVE"
+}

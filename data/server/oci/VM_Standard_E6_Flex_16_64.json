@@ -126,7 +126,6 @@
     "xsaveopt",
     "xsavec",
     "xgetbv1",
-    "xsaves",
     "avx_vnni",
     "avx512_bf16",
     "clzero",
@@ -195,7 +194,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 1,
-  "average_time_to_start": 54.0,
+  "average_time_to_start": 85.5,
   "retirement_date": null,
   "status": "ACTIVE"
 }

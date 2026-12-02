@@ -1,0 +1,70 @@
+{
+  "vendor_id": "alicloud",
+  "database_id": "pg.n4.2xlarge.1",
+  "name": "pg.n4.2xlarge.1",
+  "api_reference": "pg.n4.2xlarge.1",
+  "api_reference_object": {
+    "engine": "PostgreSQL",
+    "instance_type": "pg.n4.2xlarge.1",
+    "category": "Basic"
+  },
+  "display_name": "pg.n4.2xlarge.1",
+  "description": "General Purpose Basic Edition (16 vCPUs, 64 GiB RAM)",
+  "family": "General Purpose",
+  "series": "pg.n4",
+  "server_id": null,
+  "vcpus": 16,
+  "memory_amount": 65536,
+  "engine": "POSTGRESQL",
+  "wire_protocol": "POSTGRESQL",
+  "engine_versions": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "auto_upgrade_versions": 1,
+  "ha": [
+    "none"
+  ],
+  "ha_strategy": [
+    "none"
+  ],
+  "max_read_replicas": 0,
+  "custom_config": 1,
+  "custom_extensions": 1,
+  "storage_size": 0,
+  "storage_extra_min": 11,
+  "storage_extra_max": 68719,
+  "storage_extra_autosize": 1,
+  "compatible_storage_ids": [
+    "cloud_essd-basic",
+    "cloud_essd2-basic",
+    "cloud_essd3-basic",
+    "cloud_auto-basic"
+  ],
+  "disk_encryption": 1,
+  "scheduled_backups": 1,
+  "continuous_backups": 0,
+  "connection_pool": 1,
+  "system_monitoring": 1,
+  "database_monitoring": 1,
+  "autotuning_advice": null,
+  "autotuning_apply": null,
+  "sla": null,
+  "security_features": [
+    "ip-filtering",
+    "private-network",
+    "identity-based-auth",
+    "client-cert-auth",
+    "enforced-tls",
+    "audit-logging"
+  ],
+  "retirement_date": null,
+  "status": "PLANNED_FOR_RETIREMENT"
+}

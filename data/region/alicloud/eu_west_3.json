@@ -1,0 +1,18 @@
+{
+  "vendor_id": "alicloud",
+  "region_id": "eu-west-3",
+  "name": "Netherlands(Amsterdam)",
+  "api_reference": "eu-west-3",
+  "display_name": "Amsterdam (NL)",
+  "aliases": [],
+  "country_id": "NL",
+  "state": null,
+  "city": "Amsterdam",
+  "address_line": null,
+  "zip_code": null,
+  "lon": 4.9041,
+  "lat": 52.3676,
+  "founding_year": 2026,
+  "green_energy": null,
+  "status": "ACTIVE"
+}

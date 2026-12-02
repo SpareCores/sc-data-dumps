@@ -1,0 +1,69 @@
+{
+  "vendor_id": "alicloud",
+  "database_id": "pg.x2m.4xlarge.2c",
+  "name": "pg.x2m.4xlarge.2c",
+  "api_reference": "pg.x2m.4xlarge.2c",
+  "api_reference_object": {
+    "engine": "PostgreSQL",
+    "instance_type": "pg.x2m.4xlarge.2c",
+    "category": "HighAvailability"
+  },
+  "display_name": "pg.x2m.4xlarge.2c",
+  "description": "Dedicated High-availability Edition (32 vCPUs, 64 GiB RAM, ARM)",
+  "family": "Dedicated",
+  "series": "pg.x2m",
+  "server_id": null,
+  "vcpus": 32,
+  "memory_amount": 65536,
+  "engine": "POSTGRESQL",
+  "wire_protocol": "POSTGRESQL",
+  "engine_versions": [
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18"
+  ],
+  "auto_upgrade_versions": 1,
+  "ha": [
+    "multi-zone",
+    "single-zone"
+  ],
+  "ha_strategy": [
+    "passive-standby"
+  ],
+  "max_read_replicas": 32,
+  "custom_config": 1,
+  "custom_extensions": 1,
+  "storage_size": 0,
+  "storage_extra_min": 11,
+  "storage_extra_max": 68719,
+  "storage_extra_autosize": 1,
+  "compatible_storage_ids": [
+    "cloud_essd-ha",
+    "cloud_essd2-ha",
+    "cloud_essd3-ha",
+    "cloud_auto-ha"
+  ],
+  "disk_encryption": 1,
+  "scheduled_backups": 1,
+  "continuous_backups": 730,
+  "connection_pool": 1,
+  "system_monitoring": 1,
+  "database_monitoring": 1,
+  "autotuning_advice": null,
+  "autotuning_apply": null,
+  "sla": 99.99,
+  "security_features": [
+    "ip-filtering",
+    "private-network",
+    "identity-based-auth",
+    "client-cert-auth",
+    "enforced-tls",
+    "customer-managed-keys",
+    "audit-logging"
+  ],
+  "retirement_date": null,
+  "status": "ACTIVE"
+}
