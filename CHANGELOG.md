@@ -1,3 +1,87 @@
+## v0.13.0+20261203064712 (Dec 03, 2026)
+
+This is an automated release with 72 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47035490782
+
+
+### server
+
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.c6e.8xlarge
+- Update: alicloud/ecs.d1ne.14xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.ebmgn7ix.32xlarge
+- Update: alicloud/ecs.ebmgn8is.32xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is-8x.32xlarge
+- Update: alicloud/ecs.gn8t-2x.8xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.r10a.12xlarge
+- Update: alicloud/ecs.r10a.16xlarge
+- Update: alicloud/ecs.r10a.24xlarge
+- Update: alicloud/ecs.r10a.2xlarge
+- Update: alicloud/ecs.r10a.32xlarge
+- Update: alicloud/ecs.r10a.48xlarge
+- Update: alicloud/ecs.r10a.4xlarge
+- Update: alicloud/ecs.r10a.64xlarge
+- Update: alicloud/ecs.r10a.8xlarge
+- Update: alicloud/ecs.r10a.large
+- Update: alicloud/ecs.r10a.xlarge
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/m8azn.3xlarge
+- Update: aws/m8azn.large
+- Update: aws/m8azn.medium
+- Update: aws/m8azn.xlarge
+- Update: aws/r8idb.metal-48xl
+- Update: aws/r8idn.12xlarge
+- Update: aws/r8idn.16xlarge
+- Update: aws/r8idn.24xlarge
+- Update: aws/r8idn.2xlarge
+- Update: aws/r8idn.32xlarge
+- Update: aws/r8idn.48xlarge
+- Update: aws/r8idn.4xlarge
+- Update: aws/r8idn.8xlarge
+- Update: aws/r8idn.96xlarge
+- Update: aws/r8idn.large
+- Update: aws/r8idn.metal-48xl
+- Update: aws/r8idn.metal-96xl
+- Update: aws/r8idn.xlarge
+- Update: aws/x8g.12xlarge
+- Update: aws/x8g.16xlarge
+- Update: aws/x8g.24xlarge
+- Update: aws/x8g.2xlarge
+- Update: aws/x8g.8xlarge
+- Update: oci/VM.Standard.A1.Flex.8-32
+- Update: ovh/h100-380
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.0+20261203025323 (Dec 03, 2026)
 
 This is an automated release with 56 new/updated/deleted resources.

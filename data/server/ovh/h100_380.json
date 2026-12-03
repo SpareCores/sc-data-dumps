@@ -57,6 +57,7 @@
     "lm",
     "rep_good",
     "nopl",
+    "xtopology",
     "cpuid",
     "extd_apicid",
     "tsc_known_freq",
@@ -171,8 +172,8 @@
       "family": "Hopper",
       "model": "NVIDIA H100 PCIe",
       "memory": 81559,
-      "firmware_version": "535.274.02",
-      "bios_version": "96.00.5E.00.01",
+      "firmware_version": "580.178.04",
+      "bios_version": "96.00.AF.00.01",
       "graphics_clock": 1755,
       "sm_clock": 1755,
       "mem_clock": 1593,
@@ -217,7 +218,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": null,
+  "average_time_to_start": 371.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }
