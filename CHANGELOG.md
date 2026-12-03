@@ -1,3 +1,72 @@
+## v0.13.0+20261203102524 (Dec 03, 2026)
+
+This is an automated release with 60 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47063842465
+
+
+### server
+
+- Update: alicloud/ecs.c6.4xlarge
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.c6e.8xlarge
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.d1ne.14xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.ebmg6.26xlarge
+- Update: alicloud/ecs.ebmgn7ix.32xlarge
+- Update: alicloud/ecs.g6.4xlarge
+- Update: alicloud/ecs.g7.2xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.16xlarge
+- Update: alicloud/ecs.gn8v-tee-8x.48xlarge
+- Update: alicloud/ecs.gn9gc-4x.32xlarge
+- Update: alicloud/ecs.gn9gc-8x.64xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfc6.6xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfg6.6xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: alicloud/ecs.u1-c1m1.4xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/m8azn.12xlarge
+- Update: aws/m8azn.24xlarge
+- Update: aws/m8azn.3xlarge
+- Update: aws/m8azn.6xlarge
+- Update: aws/m8azn.metal-12xl
+- Update: aws/m8azn.metal-24xl
+- Update: aws/m8idb.metal-96xl
+- Update: aws/r7iz.12xlarge
+- Update: aws/r7iz.16xlarge
+- Update: aws/r7iz.2xlarge
+- Update: aws/r7iz.4xlarge
+- Update: aws/r7iz.8xlarge
+- Update: aws/r7iz.large
+- Update: aws/r7iz.metal-16xl
+- Update: aws/r7iz.xlarge
+- Update: aws/x8aedz.3xlarge
+- Update: aws/x8aedz.6xlarge
+- Update: aws/x8aedz.large
+- Update: aws/x8aedz.xlarge
+- Update: aws/x8g.metal-48xl
+- Update: oci/VM.Standard3.Flex.2-32
+- Update: upcloud/GPU-12xCPU-128GB-1xL40S
+- Update: upcloud/GPU-16xCPU-192GB-1xL40S
+- Update: upcloud/GPU-20xCPU-256GB-1xL40S
+- Update: upcloud/GPU-8xCPU-64GB-1xL40S
+
 ## v0.13.0+20261203064712 (Dec 03, 2026)
 
 This is an automated release with 72 new/updated/deleted resources.
