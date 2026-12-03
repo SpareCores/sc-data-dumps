@@ -204,8 +204,8 @@
     "arch_capabilities"
   ],
   "cpus": [],
-  "ecpus": null,
-  "scalability": null,
+  "ecpus": 99.6,
+  "scalability": 51.87,
   "hw_virt": 1,
   "memory_amount": 786432,
   "memory_amount_actual": 786432,

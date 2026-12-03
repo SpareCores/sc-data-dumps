@@ -1,3 +1,71 @@
+## v0.13.0+20261203180906 (Dec 03, 2026)
+
+This is an automated release with 59 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47142961712
+
+
+### server
+
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.ebmg8i.48xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn8te.16xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.gn9gc-4x.32xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfc6.6xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfg8i.8xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.hfr6.6xlarge
+- Update: alicloud/ecs.r7.2xlarge
+- Update: alicloud/ecs.r7.xlarge
+- Update: alicloud/ecs.u0.c1m1.large
+- Update: alicloud/ecs.u0.c1m1.xlarge
+- Update: alicloud/ecs.u0.c1m2.large
+- Update: alicloud/ecs.u0.c1m2.xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/d3en.12xlarge
+- Update: aws/m8ib.12xlarge
+- Update: aws/m8ib.16xlarge
+- Update: aws/m8ib.24xlarge
+- Update: aws/m8ib.2xlarge
+- Update: aws/m8ib.32xlarge
+- Update: aws/m8ib.48xlarge
+- Update: aws/m8ib.4xlarge
+- Update: aws/m8ib.8xlarge
+- Update: aws/m8ib.large
+- Update: aws/m8ib.xlarge
+- Update: aws/m8idb.96xlarge
+- Update: aws/m8idb.metal-48xl
+- Update: aws/m8in.12xlarge
+- Update: aws/m8in.16xlarge
+- Update: aws/m8in.24xlarge
+- Update: aws/m8in.2xlarge
+- Update: aws/m8in.32xlarge
+- Update: aws/m8in.48xlarge
+- Update: aws/m8in.4xlarge
+- Update: aws/m8in.8xlarge
+- Update: aws/m8in.96xlarge
+- Update: aws/m8in.large
+- Update: aws/m8in.metal-48xl
+- Update: aws/m8in.xlarge
+- Update: oci/VM.Standard.E4.Flex.4-32
+- Update: ovh/h200-1920-eph
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: vultr/vbm-128c-2048gb-amd
+
 ## v0.13.0+20261203133253 (Dec 03, 2026)
 
 This is an automated release with 66 new/updated/deleted resources.
