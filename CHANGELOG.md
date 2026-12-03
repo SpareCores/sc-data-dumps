@@ -1,3 +1,68 @@
+## v0.13.0+20261203025323 (Dec 03, 2026)
+
+This is an automated release with 56 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47009009566
+
+
+### server
+
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.c6e.26xlarge
+- Update: alicloud/ecs.c6e.8xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.ebmg6.26xlarge
+- Update: alicloud/ecs.ebmgn8is.32xlarge
+- Update: alicloud/ecs.g7.3xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is.2xlarge
+- Update: alicloud/ecs.gn8is.4xlarge
+- Update: alicloud/ecs.gn8is-8x.32xlarge
+- Update: alicloud/ecs.gn9gc-4x.32xlarge
+- Update: alicloud/ecs.gn9gc-8x.64xlarge
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.2xlarge
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.u1-c1m2.4xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/m5dn.12xlarge
+- Update: aws/m5dn.16xlarge
+- Update: aws/m5dn.24xlarge
+- Update: aws/m5dn.2xlarge
+- Update: aws/m5dn.4xlarge
+- Update: aws/m5dn.8xlarge
+- Update: aws/m5dn.large
+- Update: aws/m5dn.metal
+- Update: aws/m5dn.xlarge
+- Update: aws/m5n.24xlarge
+- Update: aws/m5n.metal
+- Update: aws/r8idb.12xlarge
+- Update: aws/r8idb.16xlarge
+- Update: aws/r8idb.24xlarge
+- Update: aws/r8idb.2xlarge
+- Update: aws/r8idb.32xlarge
+- Update: aws/r8idb.48xlarge
+- Update: aws/r8idb.8xlarge
+- Update: aws/r8idb.metal-96xl
+- Update: aws/r8idb.xlarge
+- Update: aws/r8id.metal-96xl
+- Update: aws/x8g.2xlarge
+- Update: aws/x8g.8xlarge
+- Update: aws/x8g.large
+- Update: aws/x8i.96xlarge
+- Update: oci/VM.Standard1.2
+- Update: upcloud/GPU-12xCPU-128GB-1xL40S
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-192GB-1xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-1xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-8xCPU-64GB-1xL40S
+
 ## v0.13.0+20261202232753 (Dec 02, 2026)
 
 This is an automated release with 39 new/updated/deleted resources.
