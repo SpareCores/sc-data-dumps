@@ -1,3 +1,74 @@
+## v0.13.0+20261203220953 (Dec 03, 2026)
+
+This is an automated release with 59 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47189008089
+
+
+### server
+
+- Update: alicloud/ecs.c7.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.gn8t-2x.8xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.gn8te.8xlarge
+- Update: alicloud/ecs.gn8v.4xlarge
+- Update: alicloud/ecs.gn8v.6xlarge
+- Update: alicloud/ecs.r7.2xlarge
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.u1-c1m2.3xlarge
+- Update: alicloud/ecs.u1-c1m4.3xlarge
+- Update: alicloud/ecs.u1-c1m4.4xlarge
+- Update: aws/c7gn.12xlarge
+- Update: aws/c7gn.2xlarge
+- Update: aws/c7gn.4xlarge
+- Update: aws/c7gn.large
+- Update: aws/c7gn.medium
+- Update: aws/c7gn.xlarge
+- Update: aws/m8ib.16xlarge
+- Update: aws/m8ib.24xlarge
+- Update: aws/m8ib.32xlarge
+- Update: aws/m8ib.48xlarge
+- Update: aws/m8ib.96xlarge
+- Update: aws/m8ib.metal-48xl
+- Update: aws/m8ib.metal-96xl
+- Update: aws/m8idn.12xlarge
+- Update: aws/m8idn.16xlarge
+- Update: aws/m8idn.24xlarge
+- Update: aws/m8idn.32xlarge
+- Update: aws/m8idn.48xlarge
+- Update: aws/m8idn.4xlarge
+- Update: aws/m8idn.8xlarge
+- Update: aws/m8idn.96xlarge
+- Update: aws/m8idn.metal-48xl
+- Update: aws/m8in.metal-96xl
+- Update: aws/m9gd.metal-48xl
+- Update: aws/t9g.nano
+- Update: aws/x2iezn.12xlarge
+- Update: aws/x2iezn.2xlarge
+- Update: aws/x2iezn.4xlarge
+- Update: aws/x2iezn.8xlarge
+- Update: aws/x2iezn.metal
+- Update: oci/VM.Optimized3.Flex.2-32
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: vultr/vbm-128c-2048gb-amd
+- Update: vultr/vbm-8c-128gb-amd
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.0+20261203180906 (Dec 03, 2026)
 
 This is an automated release with 59 new/updated/deleted resources.
