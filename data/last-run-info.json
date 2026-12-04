@@ -50,7 +50,7 @@
     "ghp-import==2.1.0",
     "google-api-core==2.45.0",
     "google-api-python-client==2.203.0",
-    "google-auth==2.63.2",
+    "google-auth==2.63.3",
     "google-auth-httplib2==0.4.4",
     "google-cloud==0.34.0",
     "google-cloud-billing==1.21.0",
@@ -67,7 +67,7 @@
     "grpcio-status==1.86.0",
     "hcloud==2.28.0",
     "httplib2==0.32.1",
-    "idna==3.20",
+    "idna==3.21",
     "iniconfig==2.3.1",
     "isodate==0.7.2",
     "jinja2==3.1.6",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.0",
-    "NEWVERSION": "v0.13.0+20261204014002",
-    "NEWVERSIONDATE": "v0.13.0+20261204014002 (Dec 04, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 60 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47227607275",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47227607275"
+    "NEWVERSION": "v0.13.0+20261204061508",
+    "NEWVERSIONDATE": "v0.13.0+20261204061508 (Dec 04, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 58 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47261884376",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47261884376"
   },
-  "timestamp": "2026-12-04T01:40:02Z"
+  "timestamp": "2026-12-04T06:15:08Z"
 }
