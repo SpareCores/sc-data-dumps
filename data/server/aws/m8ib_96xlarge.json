@@ -152,8 +152,8 @@
     "arch_capabilities"
   ],
   "cpus": [],
-  "ecpus": null,
-  "scalability": null,
+  "ecpus": 196.8,
+  "scalability": 51.25,
   "hw_virt": 0,
   "memory_amount": 1572864,
   "memory_amount_actual": 1572864,
@@ -202,7 +202,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": 82.0,
+  "average_time_to_start": 58.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }

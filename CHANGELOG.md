@@ -1,3 +1,49 @@
+## v0.13.1+20261204215612 (Dec 04, 2026)
+
+This is an automated release with 37 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47412075591
+
+
+### server
+
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.gn5i-c16g1.4xlarge
+- Update: alicloud/ecs.gn5i-c2g1.large
+- Update: alicloud/ecs.gn5i-c4g1.xlarge
+- Update: alicloud/ecs.gn5i-c8g1.2xlarge
+- Update: alicloud/ecs.gn8t-2x.8xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.gn8te.16xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: aws/d3en.12xlarge
+- Update: aws/m8ib.12xlarge
+- Update: aws/m8ib.16xlarge
+- Update: aws/m8ib.24xlarge
+- Update: aws/m8ib.2xlarge
+- Update: aws/m8ib.32xlarge
+- Update: aws/m8ib.48xlarge
+- Update: aws/m8ib.4xlarge
+- Update: aws/m8ib.8xlarge
+- Update: aws/m8ib.96xlarge
+- Update: aws/m8ib.metal-48xl
+- Update: aws/m8ib.xlarge
+- Update: aws/m8idn.large
+- Update: aws/m8idn.xlarge
+- Update: aws/m8in.48xlarge
+- Update: aws/m8in.metal-48xl
+- Update: oci/VM.Optimized3.Flex.8-32
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+- Update: vultr/vcg-a40-24c-120g-48vram
+
 ## v0.13.1+20261204182933 (Dec 04, 2026)
 
 This is an automated release with 19 new/updated/deleted resources.

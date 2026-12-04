@@ -94,7 +94,7 @@
     "multidict==7.2.1",
     "oauthlib==4.0.1",
     "oci==2.193.0",
-    "opentelemetry-api==1.45.3",
+    "opentelemetry-api==1.46.0",
     "ovh==1.2.0",
     "packaging==26.4",
     "paginate==0.5.7",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261204182933",
-    "NEWVERSIONDATE": "v0.13.1+20261204182933 (Dec 04, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 19 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47372558747",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47372558747"
+    "NEWVERSION": "v0.13.1+20261204215612",
+    "NEWVERSIONDATE": "v0.13.1+20261204215612 (Dec 04, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 37 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47412075591",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47412075591"
   },
-  "timestamp": "2026-12-04T18:29:33Z"
+  "timestamp": "2026-12-04T21:56:12Z"
 }
