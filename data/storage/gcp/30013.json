@@ -6,7 +6,7 @@
   "storage_type": "SSD",
   "max_iops": 9600,
   "max_throughput": 2400,
-  "min_size": 2048,
-  "max_size": 32768,
+  "min_size": 2199,
+  "max_size": 35184,
   "status": "ACTIVE"
 }

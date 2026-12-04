@@ -182,6 +182,9 @@
     "standard",
     "hdd"
   ],
+  "bootable_storage_ids": [
+    "maxiops"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": null,
   "network_storage_speed_baseline": null,

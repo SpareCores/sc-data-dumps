@@ -135,7 +135,7 @@
     "setuptools==79.0.1",
     "shellingham==1.5.4",
     "six==1.17.0",
-    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@fa8b25ac3b6c091916bb34934c327ed85d875b5a",
+    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@a2b778d3d21fe6f2e3276d3acf63adcb662e6e68",
     "sqlalchemy==2.0.58",
     "sqlmodel==0.0.44",
     "tinycss2==1.5.1",
@@ -152,11 +152,11 @@
     "yarl==1.25.1"
   ],
   "environment_variables": {
-    "CRAWLER_VERSION": "0.13.0",
-    "NEWVERSION": "v0.13.0+20261204061508",
-    "NEWVERSIONDATE": "v0.13.0+20261204061508 (Dec 04, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 58 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47261884376",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47261884376"
+    "CRAWLER_VERSION": "0.13.1",
+    "NEWVERSION": "v0.13.1+20261204150731",
+    "NEWVERSIONDATE": "v0.13.1+20261204150731 (Dec 04, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 5519 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47329659874",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47329659874"
   },
-  "timestamp": "2026-12-04T06:15:08Z"
+  "timestamp": "2026-12-04T15:07:31Z"
 }

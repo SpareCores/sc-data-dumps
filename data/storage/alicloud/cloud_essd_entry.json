@@ -1,0 +1,12 @@
+{
+  "vendor_id": "alicloud",
+  "storage_id": "cloud_essd_entry",
+  "name": "cloud_essd_entry",
+  "description": "ESSD Entry disk, for the universal (u) and economy (e) families.",
+  "storage_type": "SSD",
+  "max_iops": 6000,
+  "max_throughput": 150,
+  "min_size": 11,
+  "max_size": 35184,
+  "status": "ACTIVE"
+}

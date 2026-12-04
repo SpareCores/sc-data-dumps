@@ -158,6 +158,11 @@
     "higher-performance",
     "ultra-high-performance"
   ],
+  "bootable_storage_ids": [
+    "balanced",
+    "higher-performance",
+    "ultra-high-performance"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": 5.6,
   "network_storage_speed_baseline": null,

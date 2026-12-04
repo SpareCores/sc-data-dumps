@@ -208,6 +208,15 @@
     "io2",
     "io2a"
   ],
+  "bootable_storage_ids": [
+    "standard",
+    "gp2",
+    "gp3",
+    "gp3a",
+    "io1",
+    "io2",
+    "io2a"
+  ],
   "network_speed_baseline": 200.0,
   "network_speed_max": 200.0,
   "network_storage_speed_baseline": 0.087,

@@ -183,6 +183,9 @@
     "block_storage_high_perf",
     "block_storage_storage_opt"
   ],
+  "bootable_storage_ids": [
+    "block_storage_high_perf"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": 15.0,
   "network_storage_speed_baseline": null,

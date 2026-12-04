@@ -107,6 +107,10 @@
     "30013",
     "30016"
   ],
+  "bootable_storage_ids": [
+    "30014",
+    "30017"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": null,
   "network_storage_speed_baseline": null,

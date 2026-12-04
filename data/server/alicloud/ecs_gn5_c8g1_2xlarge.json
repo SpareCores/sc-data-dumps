@@ -153,10 +153,10 @@
   "storage_read_throughput_max": null,
   "storage_write_throughput_max": null,
   "compatible_storage_ids": [
-    "cloud_essd-pl0",
-    "cloud_essd-pl1",
-    "cloud_essd-pl2",
-    "cloud_essd-pl3",
+    "cloud_ssd",
+    "cloud_efficiency"
+  ],
+  "bootable_storage_ids": [
     "cloud_ssd",
     "cloud_efficiency"
   ],

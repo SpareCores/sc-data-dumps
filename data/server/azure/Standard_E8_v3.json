@@ -143,6 +143,11 @@
     "StandardSSD_ZRS",
     "Standard_LRS"
   ],
+  "bootable_storage_ids": [
+    "StandardSSD_LRS",
+    "StandardSSD_ZRS",
+    "Standard_LRS"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": null,
   "network_storage_speed_baseline": null,

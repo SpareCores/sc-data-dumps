@@ -160,6 +160,11 @@
     "high-speed",
     "high-speed-gen2"
   ],
+  "bootable_storage_ids": [
+    "classic",
+    "high-speed",
+    "high-speed-gen2"
+  ],
   "network_speed_baseline": 8.0,
   "network_speed_max": 8.0,
   "network_storage_speed_baseline": null,

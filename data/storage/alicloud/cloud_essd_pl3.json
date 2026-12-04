@@ -2,7 +2,7 @@
   "vendor_id": "alicloud",
   "storage_id": "cloud_essd-pl3",
   "name": "cloud_essd-pl3",
-  "description": "Enterprise SSD with performance level 3.",
+  "description": "Enterprise SSD with performance level 3 (API: DiskCategory cloud_essd, PerformanceLevel PL3).",
   "storage_type": "SSD",
   "max_iops": 1000000,
   "max_throughput": 4000,

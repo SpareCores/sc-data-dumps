@@ -1,0 +1,12 @@
+{
+  "vendor_id": "alicloud",
+  "storage_id": "cloud_auto",
+  "name": "cloud_auto",
+  "description": "ESSD AutoPL disk, baseline performance of a PL1 ESSD; provisioned performance and bursts (up to 1,000,000 IOPS and 4,096 MB/s) are billed extra and not included in the price.",
+  "storage_type": "SSD",
+  "max_iops": 50000,
+  "max_throughput": 350,
+  "min_size": 1,
+  "max_size": 70369,
+  "status": "ACTIVE"
+}

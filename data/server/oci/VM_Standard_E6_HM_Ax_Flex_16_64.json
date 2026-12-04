@@ -62,6 +62,7 @@
     "higher-performance",
     "ultra-high-performance"
   ],
+  "bootable_storage_ids": null,
   "network_speed_baseline": null,
   "network_speed_max": 16.0,
   "network_storage_speed_baseline": null,

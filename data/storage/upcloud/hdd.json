@@ -7,6 +7,6 @@
   "max_iops": 600,
   "max_throughput": null,
   "min_size": 1,
-  "max_size": 4096,
+  "max_size": 4398,
   "status": "ACTIVE"
 }

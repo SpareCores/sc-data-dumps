@@ -57,8 +57,14 @@
     "cloud_essd-pl1",
     "cloud_essd-pl2",
     "cloud_essd-pl3",
-    "cloud_ssd",
-    "cloud_efficiency"
+    "cloud_auto"
+  ],
+  "bootable_storage_ids": [
+    "cloud_essd-pl0",
+    "cloud_essd-pl1",
+    "cloud_essd-pl2",
+    "cloud_essd-pl3",
+    "cloud_auto"
   ],
   "network_speed_baseline": 1.2,
   "network_speed_max": null,

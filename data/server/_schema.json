@@ -366,6 +366,13 @@
       "comment": null
     },
     {
+      "name": "bootable_storage_ids",
+      "type": "JSON",
+      "nullable": true,
+      "default": null,
+      "comment": null
+    },
+    {
       "name": "network_speed_baseline",
       "type": "FLOAT",
       "nullable": true,
