@@ -56,7 +56,6 @@
     "pdpe1gb",
     "rdtscp",
     "lm",
-    "constant_tsc",
     "rep_good",
     "nopl",
     "xtopology",
@@ -83,7 +82,6 @@
     "lahf_lm",
     "abm",
     "3dnowprefetch",
-    "cpuid_fault",
     "pti",
     "fsgsbase",
     "bmi1",
@@ -166,7 +164,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
-  "average_time_to_start": null,
+  "average_time_to_start": 53.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }

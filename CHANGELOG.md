@@ -1,3 +1,49 @@
+## v0.13.1+20261205054438 (Dec 05, 2026)
+
+This is an automated release with 37 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47475246407
+
+
+### server
+
+- New: azure/Standard_NC336ds_xl_RTXPRO6000BSE_v6
+- New: azure/Standard_NC336lds_xl_RTXPRO6000BSE_v6
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/h1.4xlarge
+- Update: aws/h1.8xlarge
+- Update: aws/hpc6id.32xlarge
+- Update: aws/hpc7g.16xlarge
+- Update: aws/hpc7g.4xlarge
+- Update: aws/hpc7g.8xlarge
+- Update: aws/m8gb.2xlarge
+- Update: aws/m8gb.large
+- Update: aws/m8gb.medium
+- Update: aws/m8gb.xlarge
+- Update: aws/r9g.16xlarge
+- Update: aws/r9g.24xlarge
+- Update: aws/r9g.2xlarge
+- Update: aws/r9g.48xlarge
+- Update: aws/r9g.8xlarge
+- Update: aws/r9gd.16xlarge
+- Update: aws/r9gd.metal-48xl
+- Update: aws/r9g.large
+- Update: aws/r9g.metal-48xl
+- Update: aws/x2gd.12xlarge
+- Update: aws/x2gd.16xlarge
+- Update: aws/x2gd.4xlarge
+- Update: aws/x2gd.8xlarge
+- Update: aws/x2gd.metal
+- Update: aws/x8aedz.24xlarge
+- Update: oci/VM.Standard.E4.Flex.16-64
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+- Update: upcloud/GPU-64xCPU-320GB-4xRTXPRO6000
+
 ## v0.13.1+20261205021230 (Dec 05, 2026)
 
 This is an automated release with 10 new/updated/deleted resources.
