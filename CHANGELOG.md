@@ -1,3 +1,71 @@
+## v0.13.1+20261205204029 (Dec 05, 2026)
+
+This is an automated release with 56 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47553901657
+
+
+### server
+
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.m2.xlarge
+- Update: alicloud/ecs.t1.small
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/g4dn.2xlarge
+- Update: aws/g4dn.4xlarge
+- Update: aws/g4dn.xlarge
+- Update: aws/i9ge.48xlarge
+- Update: aws/m8idb.96xlarge
+- Update: aws/m8ine.12xlarge
+- Update: aws/m8ine.2xlarge
+- Update: aws/m8ine.4xlarge
+- Update: aws/m8ine.8xlarge
+- Update: aws/m8ine.large
+- Update: aws/r8gb.12xlarge
+- Update: aws/r8gb.16xlarge
+- Update: aws/r8gb.24xlarge
+- Update: aws/r8gb.2xlarge
+- Update: aws/r8gb.48xlarge
+- Update: aws/r8gb.4xlarge
+- Update: aws/r8gb.8xlarge
+- Update: aws/r8gb.large
+- Update: aws/r8gb.medium
+- Update: aws/r8gb.metal-24xl
+- Update: aws/r8gb.xlarge
+- Update: aws/r8gn.12xlarge
+- Update: aws/r8gn.16xlarge
+- Update: aws/r8gn.24xlarge
+- Update: aws/r8gn.2xlarge
+- Update: aws/r8gn.48xlarge
+- Update: aws/r8gn.4xlarge
+- Update: aws/r8gn.8xlarge
+- Update: aws/r8gn.large
+- Update: aws/r8gn.metal-24xl
+- Update: aws/x9gd.12xlarge
+- Update: aws/x9gd.48xlarge
+- Update: aws/x9gd.metal-48xl
+- Update: aws/x9g.metal-48xl
+- Update: oci/VM.Standard3.Flex.4-32
+- Update: ovh/l40s-180
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261205170708 (Dec 05, 2026)
 
 This is an automated release with 42 new/updated/deleted resources.
