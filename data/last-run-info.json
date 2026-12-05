@@ -30,8 +30,8 @@
     "azure-mgmt-resource-subscriptions==1.0.0",
     "babel==2.19.0",
     "backrefs==8.3.1",
-    "boto3==1.44.18",
-    "botocore==1.44.18",
+    "boto3==1.44.19",
+    "botocore==1.44.19",
     "cachier==4.2.0",
     "cairocffi==1.7.1",
     "cairosvg==2.9.1",
@@ -94,7 +94,7 @@
     "multidict==7.2.1",
     "oauthlib==4.0.1",
     "oci==2.193.0",
-    "opentelemetry-api==1.46.0",
+    "opentelemetry-api==1.46.1",
     "ovh==1.2.0",
     "packaging==26.4",
     "paginate==0.5.7",
@@ -135,8 +135,8 @@
     "setuptools==79.0.1",
     "shellingham==1.5.4",
     "six==1.17.0",
-    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@a2b778d3d21fe6f2e3276d3acf63adcb662e6e68",
-    "sqlalchemy==2.0.58",
+    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@d0634d9680d0451ebf6effb9ae1014322bb6aee6",
+    "sqlalchemy==2.0.59",
     "sqlmodel==0.0.44",
     "tinycss2==1.5.1",
     "typer==0.29.3",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261204215612",
-    "NEWVERSIONDATE": "v0.13.1+20261204215612 (Dec 04, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 37 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47412075591",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47412075591"
+    "NEWVERSION": "v0.13.1+20261205021230",
+    "NEWVERSIONDATE": "v0.13.1+20261205021230 (Dec 05, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 10 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47446986938",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/47446986938"
   },
-  "timestamp": "2026-12-04T21:56:12Z"
+  "timestamp": "2026-12-05T02:12:30Z"
 }
