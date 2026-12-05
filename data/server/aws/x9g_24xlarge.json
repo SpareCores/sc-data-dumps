@@ -77,8 +77,8 @@
     "wfxt"
   ],
   "cpus": [],
-  "ecpus": null,
-  "scalability": null,
+  "ecpus": 95.6,
+  "scalability": 99.58,
   "hw_virt": 0,
   "memory_amount": 1572864,
   "memory_amount_actual": 1548160,

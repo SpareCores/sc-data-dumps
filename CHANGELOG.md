@@ -1,3 +1,57 @@
+## v0.13.1+20261205170708 (Dec 05, 2026)
+
+This is an automated release with 42 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47530699138
+
+
+### server
+
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8t-2x.8xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: alicloud/ecs.t6-c1m4.xlarge
+- Update: alicloud/ecs.t6-c2m1.large
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/i9ge.12xlarge
+- Update: aws/i9ge.18xlarge
+- Update: aws/i9ge.24xlarge
+- Update: aws/i9ge.2xlarge
+- Update: aws/i9ge.3xlarge
+- Update: aws/i9ge.48xlarge
+- Update: aws/i9ge.6xlarge
+- Update: aws/i9ge.large
+- Update: aws/i9ge.metal-48xl
+- Update: aws/i9ge.xlarge
+- Update: aws/m8ine.large
+- Update: aws/x9g.12xlarge
+- Update: aws/x9g.24xlarge
+- Update: aws/x9g.48xlarge
+- Update: aws/x9g.4xlarge
+- Update: aws/x9gd.12xlarge
+- Update: aws/x9gd.2xlarge
+- Update: aws/x9gd.4xlarge
+- Update: aws/x9gd.large
+- Update: aws/x9gd.medium
+- Update: aws/x9gd.xlarge
+- Update: aws/x9g.metal-48xl
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261205125522 (Dec 05, 2026)
 
 This is an automated release with 57 new/updated/deleted resources.
