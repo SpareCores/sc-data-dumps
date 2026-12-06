@@ -1,3 +1,38 @@
+## v0.13.1+20261206231457 (Dec 06, 2026)
+
+This is an automated release with 23 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47701980349
+
+
+### server
+
+- Update: alicloud/ecs.c2.large
+- Update: alicloud/ecs.c6a.32xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.g6a.32xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.m1.xlarge
+- Update: alicloud/ecs.m2.medium
+- Update: alicloud/ecs.s2.small
+- Update: alicloud/ecs.t1.small
+- Update: aws/g6e.8xlarge
+- Update: aws/r8gb.2xlarge
+- Update: aws/x9gd.metal-48xl
+- Update: oci/VM.Optimized3.Flex.4-32
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261206194141 (Dec 06, 2026)
 
 This is an automated release with 41 new/updated/deleted resources.
