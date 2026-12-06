@@ -1,3 +1,56 @@
+## v0.13.1+20261206194141 (Dec 06, 2026)
+
+This is an automated release with 41 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47678457028
+
+
+### server
+
+- Update: alicloud/ecs.c2.large
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.gn8t-2x.8xlarge
+- Update: alicloud/ecs.hfc6.4xlarge
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.m1.xlarge
+- Update: alicloud/ecs.m2.medium
+- Update: alicloud/ecs.m2.xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/g7.48xlarge
+- Update: aws/g7e.48xlarge
+- Update: aws/i9ge.12xlarge
+- Update: aws/i9ge.18xlarge
+- Update: aws/i9ge.24xlarge
+- Update: aws/i9ge.2xlarge
+- Update: aws/i9ge.3xlarge
+- Update: aws/i9ge.48xlarge
+- Update: aws/i9ge.6xlarge
+- Update: aws/i9ge.metal-48xl
+- Update: aws/i9ge.xlarge
+- Update: aws/m8ine.2xlarge
+- Update: aws/m8ine.large
+- Update: aws/x9gd.12xlarge
+- Update: aws/x9gd.4xlarge
+- Update: aws/x9g.metal-48xl
+- Update: oci/VM.Standard.A1.Flex.16-64
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261206161034 (Dec 06, 2026)
 
 This is an automated release with 5 new/updated/deleted resources.
