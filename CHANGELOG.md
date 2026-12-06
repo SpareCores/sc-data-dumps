@@ -1,3 +1,48 @@
+## v0.13.1+20261206001318 (Dec 06, 2026)
+
+This is an automated release with 36 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47575140603
+
+
+### server
+
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.m2.xlarge
+- Update: alicloud/ecs.s2.small
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/f2.12xlarge
+- Update: aws/f2.6xlarge
+- Update: aws/g4dn.12xlarge
+- Update: aws/g4dn.16xlarge
+- Update: aws/g4dn.4xlarge
+- Update: aws/g4dn.8xlarge
+- Update: aws/g4dn.metal
+- Update: aws/g5.2xlarge
+- Update: aws/g5.xlarge
+- Update: aws/g6.2xlarge
+- Update: aws/g6.4xlarge
+- Update: aws/g6e.2xlarge
+- Update: aws/g6e.xlarge
+- Update: aws/g6.xlarge
+- Update: aws/g7.2xlarge
+- Update: aws/g7.metal
+- Update: aws/gr6.4xlarge
+- Update: aws/inf1.24xlarge
+- Update: aws/inf1.2xlarge
+- Update: aws/inf1.6xlarge
+- Update: aws/inf1.xlarge
+- Update: aws/inf2.8xlarge
+- Update: aws/inf2.xlarge
+- Update: aws/p4d.24xlarge
+- Update: aws/p5.4xlarge
+- Update: aws/r8gb.8xlarge
+- Update: aws/r8idb.metal-96xl
+- Update: oci/VM.Optimized3.Flex.4-16
+
 ## v0.13.1+20261205204029 (Dec 05, 2026)
 
 This is an automated release with 56 new/updated/deleted resources.
