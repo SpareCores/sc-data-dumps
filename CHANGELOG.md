@@ -1,3 +1,42 @@
+## v0.13.1+20261206043654 (Dec 06, 2026)
+
+This is an automated release with 30 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47598375451
+
+
+### server
+
+- Update: alicloud/ecs.c6a.16xlarge
+- Update: alicloud/ecs.c6a.8xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.gn5i-c16g1.4xlarge
+- Update: alicloud/ecs.gn5i-c2g1.large
+- Update: alicloud/ecs.gn5i-c4g1.xlarge
+- Update: alicloud/ecs.gn5i-c8g1.2xlarge
+- Update: alicloud/ecs.hfc6.3xlarge
+- Update: alicloud/ecs.hfg6.3xlarge
+- Update: alicloud/ecs.r6a.16xlarge
+- Update: alicloud/ecs.r6a.8xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/dl2q.24xlarge
+- Update: aws/g5.8xlarge
+- Update: aws/g6.16xlarge
+- Update: aws/g7.4xlarge
+- Update: aws/g7.8xlarge
+- Update: aws/g7e.12xlarge
+- Update: aws/inf2.24xlarge
+- Update: aws/inf2.48xlarge
+- Update: aws/p3dn.24xlarge
+- Update: aws/p4de.24xlarge
+- Update: aws/x2gd.metal
+- Update: aws/x9gd.24xlarge
+- Update: oci/VM.Optimized3.Flex.4-16
+- Update: oci/VM.Standard.E6.Flex.4-64
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+- Update: upcloud/GPU-64xCPU-320GB-4xRTXPRO6000
+
 ## v0.13.1+20261206001318 (Dec 06, 2026)
 
 This is an automated release with 36 new/updated/deleted resources.
