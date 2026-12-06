@@ -1,3 +1,17 @@
+## v0.13.1+20261206161034 (Dec 06, 2026)
+
+This is an automated release with 5 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47659036588
+
+
+### server
+
+- Update: aws/c8ib.metal-48xl
+- Update: aws/g6.48xlarge
+- Update: aws/i9g.metal-48xl
+- Update: aws/p5e.48xlarge
+- Update: oci/VM.Standard.A1.Flex.16-64
+
 ## v0.13.1+20261206124620 (Dec 06, 2026)
 
 This is an automated release with 26 new/updated/deleted resources.
