@@ -50,7 +50,6 @@
     "pat",
     "pse36",
     "clflush",
-    "dts",
     "mmx",
     "fxsr",
     "sse",
@@ -63,8 +62,6 @@
     "rdtscp",
     "lm",
     "arch_perfmon",
-    "pebs",
-    "bts",
     "rep_good",
     "nopl",
     "xtopology",
@@ -72,7 +69,6 @@
     "tsc_known_freq",
     "pni",
     "pclmulqdq",
-    "dtes64",
     "vmx",
     "ssse3",
     "fma",
@@ -149,7 +145,6 @@
     "rdpid",
     "fsrm",
     "md_clear",
-    "flush_l1d",
     "arch_capabilities"
   ],
   "cpus": [],
@@ -194,7 +189,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 1,
-  "average_time_to_start": 73.0,
+  "average_time_to_start": 77.5,
   "retirement_date": null,
   "status": "ACTIVE"
 }

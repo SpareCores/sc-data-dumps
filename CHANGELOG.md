@@ -1,3 +1,154 @@
+## v0.13.1+20261207152740 (Dec 07, 2026)
+
+This is an automated release with 133 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47827263631
+
+
+### region
+
+- New: upcloud/se-pit1
+
+### zone
+
+- New: upcloud/se-pit1/se-pit1
+
+### server
+
+- Update: alicloud/ecs.c1.large
+- Update: alicloud/ecs.c1.small
+- Update: alicloud/ecs.c2.large
+- Update: alicloud/ecs.c2.medium
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.c6.2xlarge
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.large
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.g6.2xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8t-4x.16xlarge
+- Update: alicloud/ecs.hfc6.2xlarge
+- Update: alicloud/ecs.hfg6.2xlarge
+- Update: alicloud/ecs.m1.medium
+- Update: alicloud/ecs.m1.xlarge
+- Update: alicloud/ecs.m2.medium
+- Update: alicloud/ecs.m2.xlarge
+- Update: alicloud/ecs.r7a-nps1.16xlarge
+- Update: alicloud/ecs.s2.2xlarge
+- Update: alicloud/ecs.s2.xlarge
+- Update: alicloud/ecs.s3.large
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: aws/g6e.2xlarge
+- Update: aws/i9g.metal-48xl
+- Update: aws/x8i.16xlarge
+- Update: azure/Standard_D16pds_v5
+- Update: azure/Standard_D16pds_v6
+- Update: azure/Standard_D16plds_v5
+- Update: azure/Standard_D16plds_v6
+- Update: azure/Standard_D16pls_v5
+- Update: azure/Standard_D16pls_v6
+- Update: azure/Standard_D16ps_v5
+- Update: azure/Standard_D16ps_v6
+- Update: azure/Standard_D2pds_v5
+- Update: azure/Standard_D2pds_v6
+- Update: azure/Standard_D2plds_v5
+- Update: azure/Standard_D2plds_v6
+- Update: azure/Standard_D2pls_v5
+- Update: azure/Standard_D2pls_v6
+- Update: azure/Standard_D2ps_v5
+- Update: azure/Standard_D2ps_v6
+- Update: azure/Standard_D32pds_v5
+- Update: azure/Standard_D32pds_v6
+- Update: azure/Standard_D32plds_v5
+- Update: azure/Standard_D32plds_v6
+- Update: azure/Standard_D32pls_v5
+- Update: azure/Standard_D32pls_v6
+- Update: azure/Standard_D32ps_v5
+- Update: azure/Standard_D32ps_v6
+- Update: azure/Standard_D48pds_v5
+- Update: azure/Standard_D48pds_v6
+- Update: azure/Standard_D48plds_v5
+- Update: azure/Standard_D48plds_v6
+- Update: azure/Standard_D48pls_v5
+- Update: azure/Standard_D48pls_v6
+- Update: azure/Standard_D48ps_v5
+- Update: azure/Standard_D48ps_v6
+- Update: azure/Standard_D4pds_v5
+- Update: azure/Standard_D4pds_v6
+- Update: azure/Standard_D4plds_v5
+- Update: azure/Standard_D4plds_v6
+- Update: azure/Standard_D4pls_v5
+- Update: azure/Standard_D4pls_v6
+- Update: azure/Standard_D4ps_v5
+- Update: azure/Standard_D4ps_v6
+- Update: azure/Standard_D64pds_v5
+- Update: azure/Standard_D64pds_v6
+- Update: azure/Standard_D64plds_v5
+- Update: azure/Standard_D64plds_v6
+- Update: azure/Standard_D64pls_v5
+- Update: azure/Standard_D64pls_v6
+- Update: azure/Standard_D64ps_v5
+- Update: azure/Standard_D64ps_v6
+- Update: azure/Standard_D8pds_v5
+- Update: azure/Standard_D8pds_v6
+- Update: azure/Standard_D8plds_v5
+- Update: azure/Standard_D8plds_v6
+- Update: azure/Standard_D8pls_v5
+- Update: azure/Standard_D8pls_v6
+- Update: azure/Standard_D8ps_v5
+- Update: azure/Standard_D8ps_v6
+- Update: azure/Standard_D96plds_v6
+- Update: azure/Standard_D96pls_v6
+- Update: azure/Standard_E16pds_v5
+- Update: azure/Standard_E16pds_v6
+- Update: azure/Standard_E16ps_v5
+- Update: azure/Standard_E16ps_v6
+- Update: azure/Standard_E20pds_v5
+- Update: azure/Standard_E20ps_v5
+- Update: azure/Standard_E2pds_v5
+- Update: azure/Standard_E2pds_v6
+- Update: azure/Standard_E2ps_v5
+- Update: azure/Standard_E2ps_v6
+- Update: azure/Standard_E32pds_v5
+- Update: azure/Standard_E32pds_v6
+- Update: azure/Standard_E32ps_v5
+- Update: azure/Standard_E32ps_v6
+- Update: azure/Standard_E4pds_v5
+- Update: azure/Standard_E4pds_v6
+- Update: azure/Standard_E4ps_v5
+- Update: azure/Standard_E4ps_v6
+- Update: azure/Standard_E8pds_v5
+- Update: azure/Standard_E8pds_v6
+- Update: azure/Standard_E8ps_v5
+- Update: azure/Standard_E8ps_v6
+- Update: azure/Standard_NC16as_T4_v3
+- Update: azure/Standard_NC4as_T4_v3
+- Update: azure/Standard_NC64as_T4_v3
+- Update: azure/Standard_NC8as_T4_v3
+- Update: azure/Standard_NV12ads_A10_v5
+- Update: azure/Standard_NV18ads_A10_v5
+- Update: azure/Standard_NV36adms_A10_v5
+- Update: azure/Standard_NV36ads_A10_v5
+- Update: azure/Standard_NV6ads_A10_v5
+- Update: azure/Standard_NV72ads_A10_v5
+- Update: oci/VM.Optimized3.Flex.4-16
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: vultr/vx1-m-96c-768gb
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261207114231 (Dec 07, 2026)
 
 This is an automated release with 36 new/updated/deleted resources.

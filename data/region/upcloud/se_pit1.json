@@ -1,0 +1,18 @@
+{
+  "vendor_id": "upcloud",
+  "region_id": "se-pit1",
+  "name": "Pite\u00e5 #1",
+  "api_reference": "se-pit1",
+  "display_name": "Pite\u00e5 #1 (SE)",
+  "aliases": [],
+  "country_id": "SE",
+  "state": "Norrbotten",
+  "city": "Pite\u00e5",
+  "address_line": null,
+  "zip_code": null,
+  "lon": 21.4794,
+  "lat": 65.3172,
+  "founding_year": 2026,
+  "green_energy": 0,
+  "status": "ACTIVE"
+}
