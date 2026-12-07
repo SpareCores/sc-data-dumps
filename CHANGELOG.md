@@ -1,3 +1,43 @@
+## v0.13.1+20261207033954 (Dec 07, 2026)
+
+This is an automated release with 28 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47724821735
+
+
+### server
+
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.c6a.32xlarge
+- Update: alicloud/ecs.c6t.26xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.g6a.32xlarge
+- Update: alicloud/ecs.m2.xlarge
+- Update: aws/f2.12xlarge
+- Update: aws/f2.6xlarge
+- Update: aws/g4dn.metal
+- Update: aws/g6.4xlarge
+- Update: aws/g6e.xlarge
+- Update: aws/g7.2xlarge
+- Update: aws/g7.metal
+- Update: aws/gr6.4xlarge
+- Update: aws/inf2.24xlarge
+- Update: aws/p4d.24xlarge
+- Update: upcloud/GPU-24xCPU-240GB-1xB200
+- Update: upcloud/GPU-48xCPU-480GB-2xB200
+
+### database
+
+- Update: gcp/db-perf-optimized-C4D-16
+- Update: gcp/db-perf-optimized-C4D-192
+- Update: gcp/db-perf-optimized-C4D-2
+- Update: gcp/db-perf-optimized-C4D-32
+- Update: gcp/db-perf-optimized-C4D-4
+- Update: gcp/db-perf-optimized-C4D-48
+- Update: gcp/db-perf-optimized-C4D-64
+- Update: gcp/db-perf-optimized-C4D-8
+- Update: gcp/db-perf-optimized-C4D-96
+
 ## v0.13.1+20261206231457 (Dec 06, 2026)
 
 This is an automated release with 23 new/updated/deleted resources.
