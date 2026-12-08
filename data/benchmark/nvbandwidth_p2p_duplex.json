@@ -3,6 +3,12 @@
   "category": "GPU bandwidth",
   "subcategory": "Peer-to-peer",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/nvbandwidth:main"
+    ],
+    "inspector_tasks": [
+      "nvbandwidth"
+    ],
     "kind": "measured"
   },
   "name": "GPU-to-GPU P2P duplex bandwidth (nvbandwidth)",

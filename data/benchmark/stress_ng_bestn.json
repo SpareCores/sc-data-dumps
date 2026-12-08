@@ -3,6 +3,12 @@
   "category": "stress-ng",
   "subcategory": null,
   "source": {
+    "images": [
+      "ghcr.io/sparecores/stress-ng:main"
+    ],
+    "inspector_tasks": [
+      "stressngfull"
+    ],
     "kind": "measured"
   },
   "name": "stress-ng div16 multi-core",

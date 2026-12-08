@@ -3,6 +3,12 @@
   "category": "GPU bandwidth",
   "subcategory": "Node (all GPUs)",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/nvbandwidth:main"
+    ],
+    "inspector_tasks": [
+      "nvbandwidth"
+    ],
     "kind": "measured"
   },
   "name": "Node baseline directional bandwidth (nvbandwidth)",

@@ -3,6 +3,12 @@
   "category": "Memory bandwidth",
   "subcategory": "membench",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/membench:main"
+    ],
+    "inspector_tasks": [
+      "membench"
+    ],
     "kind": "measured"
   },
   "name": "Memory copy bandwidth (sc-membench)",

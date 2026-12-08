@@ -3,6 +3,12 @@
   "category": "Memory latency",
   "subcategory": "membench",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/membench:main"
+    ],
+    "inspector_tasks": [
+      "membench"
+    ],
     "kind": "measured"
   },
   "name": "Memory latency (sc-membench)",

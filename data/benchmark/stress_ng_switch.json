@@ -3,6 +3,12 @@
   "category": "stress-ng",
   "subcategory": "Hypervisor",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/stress-ng:main"
+    ],
+    "inspector_tasks": [
+      "stressng_benchmarks"
+    ],
     "kind": "measured"
   },
   "name": "stress-ng switch",

@@ -3,6 +3,12 @@
   "category": "Static web server",
   "subcategory": null,
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-web:main"
+    ],
+    "inspector_tasks": [
+      "static_web"
+    ],
     "kind": "measured"
   },
   "name": "Static web server+client speed",

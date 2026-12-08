@@ -3,6 +3,12 @@
   "category": "LLM inference speed",
   "subcategory": "Prompt processing",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-llm:main"
+    ],
+    "inspector_tasks": [
+      "llm"
+    ],
     "kind": "measured"
   },
   "name": "LLM inference speed for prompt processing",

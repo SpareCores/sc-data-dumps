@@ -3,6 +3,12 @@
   "category": "stress-ng",
   "subcategory": "CPU float/SIMD",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/stress-ng:main"
+    ],
+    "inspector_tasks": [
+      "stressng_benchmarks"
+    ],
     "kind": "measured"
   },
   "name": "stress-ng matrix",

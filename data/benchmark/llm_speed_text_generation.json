@@ -3,6 +3,12 @@
   "category": "LLM inference speed",
   "subcategory": "Text generation",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-llm:main"
+    ],
+    "inspector_tasks": [
+      "llm"
+    ],
     "kind": "measured"
   },
   "name": "LLM inference speed for text generation",

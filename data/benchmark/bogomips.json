@@ -3,6 +3,12 @@
   "category": "Other",
   "subcategory": null,
   "source": {
+    "images": [
+      "ghcr.io/sparecores/hwinfo:main"
+    ],
+    "inspector_tasks": [
+      "lscpu"
+    ],
     "kind": "measured"
   },
   "name": "BogoMips",

@@ -3,6 +3,13 @@
   "category": "Database",
   "subcategory": "PostgreSQL",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-pgbench-postgres:main"
+    ],
+    "inspector_tasks": [
+      "pgbench_postgres_ro_durable",
+      "pgbench_postgres_dbaas_ro_durable"
+    ],
     "kind": "measured"
   },
   "name": "PostgreSQL heavy read-only throughput",

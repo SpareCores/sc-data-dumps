@@ -3,6 +3,12 @@
   "category": "Compression algos",
   "subcategory": null,
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark:main"
+    ],
+    "inspector_tasks": [
+      "compression_text"
+    ],
     "kind": "measured"
   },
   "name": "Decompression bandwidth",

@@ -3,6 +3,12 @@
   "category": "Passmark",
   "subcategory": "CPU",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-passmark:main"
+    ],
+    "inspector_tasks": [
+      "passmark"
+    ],
     "kind": "measured"
   },
   "name": "PassMark: CPU Physics Test",

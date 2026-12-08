@@ -3,6 +3,12 @@
   "category": "Cryptography",
   "subcategory": "OpenSSL",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark:main"
+    ],
+    "inspector_tasks": [
+      "openssl"
+    ],
     "kind": "measured"
   },
   "name": "OpenSSL speed",

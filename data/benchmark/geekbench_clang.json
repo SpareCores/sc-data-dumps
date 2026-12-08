@@ -3,6 +3,12 @@
   "category": "Geekbench",
   "subcategory": null,
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark:main"
+    ],
+    "inspector_tasks": [
+      "geekbench"
+    ],
     "kind": "measured"
   },
   "name": "Geekbench: Clang",

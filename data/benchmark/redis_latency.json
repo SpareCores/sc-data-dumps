@@ -3,6 +3,12 @@
   "category": "Database",
   "subcategory": "Redis",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark-redis:main"
+    ],
+    "inspector_tasks": [
+      "redis"
+    ],
     "kind": "measured"
   },
   "name": "Redis latency",

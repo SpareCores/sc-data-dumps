@@ -3,6 +3,12 @@
   "category": "Memory bandwidth",
   "subcategory": "bw_mem",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/benchmark:main"
+    ],
+    "inspector_tasks": [
+      "bw_mem"
+    ],
     "kind": "measured"
   },
   "name": "Memory bandwidth (bw_mem)",

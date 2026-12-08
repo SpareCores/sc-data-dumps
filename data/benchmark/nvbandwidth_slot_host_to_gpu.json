@@ -3,6 +3,12 @@
   "category": "GPU bandwidth",
   "subcategory": "Single GPU slot",
   "source": {
+    "images": [
+      "ghcr.io/sparecores/nvbandwidth:main"
+    ],
+    "inspector_tasks": [
+      "nvbandwidth"
+    ],
     "kind": "measured"
   },
   "name": "Per-GPU host-to-GPU bandwidth (nvbandwidth)",
