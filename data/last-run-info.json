@@ -49,7 +49,7 @@
     "frozenlist==1.8.0",
     "ghp-import==2.1.0",
     "google-api-core==2.46.0",
-    "google-api-python-client==2.203.0",
+    "google-api-python-client==2.204.0",
     "google-auth==2.63.3",
     "google-auth-httplib2==0.4.4",
     "google-cloud==0.34.0",
@@ -135,7 +135,7 @@
     "setuptools==79.0.1",
     "shellingham==1.5.4",
     "six==1.17.0",
-    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@7325c8654665afc50ca3d02f886f719d00c6ce4b",
+    "sparecores-crawler @ git+https://github.com/SpareCores/sc-crawler@fa3f709a11ed07340d2a1bb312d47406345237b5",
     "sqlalchemy==2.0.59",
     "sqlmodel==0.0.44",
     "tinycss2==1.5.1",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261208171611",
-    "NEWVERSIONDATE": "v0.13.1+20261208171611 (Dec 08, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 173 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48085770188",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48085770188"
+    "NEWVERSION": "v0.13.1+20261208175247",
+    "NEWVERSIONDATE": "v0.13.1+20261208175247 (Dec 08, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 0 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48118646931",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48118646931"
   },
-  "timestamp": "2026-12-08T17:16:11Z"
+  "timestamp": "2026-12-08T17:52:47Z"
 }
