@@ -7,12 +7,12 @@
     "instance_class": "db.m8g.12xlarge"
   },
   "display_name": "db.m8g.12xlarge",
-  "description": "General purpose (48 vCPU, 256.0 GiB RAM)",
+  "description": "General purpose (48 vCPU, 192.0 GiB RAM)",
   "family": "General Purpose",
   "series": "m8g",
   "server_id": "m8g.12xlarge",
   "vcpus": 48,
-  "memory_amount": 262144,
+  "memory_amount": 196608,
   "engine": "POSTGRESQL",
   "wire_protocol": "POSTGRESQL",
   "engine_versions": [

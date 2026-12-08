@@ -1,3 +1,21 @@
+## v0.13.1+20261208020815 (Dec 08, 2026)
+
+This is an automated release with 6 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/47947860090
+
+
+### server
+
+- Update: oci/VM.Standard.E6.Flex.8-32
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+
+### database
+
+- Update: aws/db.m8g.12xlarge
+- Update: aws/db.m8g.16xlarge
+- Update: aws/db.m8g.24xlarge
+
 ## v0.13.1+20261207221537 (Dec 07, 2026)
 
 This is an automated release with 131 new/updated/deleted resources.
