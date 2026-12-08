@@ -106,7 +106,7 @@
   "network_speed_baseline": 160.0,
   "network_speed_max": 160.0,
   "network_storage_speed_baseline": 16.0,
-  "network_storage_speed_max": 40.0,
+  "network_storage_speed_max": 64.0,
   "inbound_traffic": 0.0,
   "outbound_traffic": 0.0,
   "ipv4": 0,
