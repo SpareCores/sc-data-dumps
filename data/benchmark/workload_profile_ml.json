@@ -3,6 +3,8 @@
   "category": "Workload profile",
   "subcategory": null,
   "source": {
+    "images": null,
+    "inspector_tasks": null,
     "kind": "measured"
   },
   "name": "Workload profile: ML inference",
