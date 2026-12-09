@@ -7,12 +7,12 @@
     "instance_class": "db.m1.medium"
   },
   "display_name": "db.m1.medium",
-  "description": "General purpose (1 vCPU, 3.75 GiB RAM, 440 GB NVMe SSD)",
+  "description": "General purpose (1 vCPU, 3.7 GiB RAM, 410 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m1",
   "server_id": "m1.medium",
   "vcpus": 1,
-  "memory_amount": 3840,
+  "memory_amount": 3788,
   "engine": "POSTGRESQL",
   "wire_protocol": "POSTGRESQL",
   "engine_versions": [
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 440,
+  "storage_size": 410,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

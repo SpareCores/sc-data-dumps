@@ -7,7 +7,7 @@
     "instance_class": "db.r3.8xlarge"
   },
   "display_name": "db.r3.8xlarge",
-  "description": "Memory optimized (32 vCPU, 244.0 GiB RAM, 687 GB NVMe SSD)",
+  "description": "Memory optimized (32 vCPU, 244.0 GiB RAM, 640 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r3",
   "server_id": "r3.8xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 687,
+  "storage_size": 640,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

@@ -7,7 +7,7 @@
     "instance_class": "db.c6gd.medium"
   },
   "display_name": "db.c6gd.medium",
-  "description": "Compute optimized (1 vCPU, 2.0 GiB RAM, 63 GB NVMe SSD)",
+  "description": "Compute optimized (1 vCPU, 2.0 GiB RAM, 59 GB NVMe SSD)",
   "family": "Compute Optimized",
   "series": "c6gd",
   "server_id": "c6gd.medium",
@@ -36,7 +36,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 63,
+  "storage_size": 59,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

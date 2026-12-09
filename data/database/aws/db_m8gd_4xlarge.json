@@ -7,7 +7,7 @@
     "instance_class": "db.m8gd.4xlarge"
   },
   "display_name": "db.m8gd.4xlarge",
-  "description": "Memory optimized (16 vCPU, 64.0 GiB RAM, 1020 GB NVMe SSD)",
+  "description": "Memory optimized (16 vCPU, 64.0 GiB RAM, 950 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m8gd",
   "server_id": "m8gd.4xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 1020,
+  "storage_size": 950,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

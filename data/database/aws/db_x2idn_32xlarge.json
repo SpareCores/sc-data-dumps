@@ -7,7 +7,7 @@
     "instance_class": "db.x2idn.32xlarge"
   },
   "display_name": "db.x2idn.32xlarge",
-  "description": "Memory optimized (128 vCPU, 2048.0 GiB RAM, 4080 GB NVMe SSD)",
+  "description": "Memory optimized (128 vCPU, 2048.0 GiB RAM, 3800 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "x2idn",
   "server_id": "x2idn.32xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 4080,
+  "storage_size": 3800,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

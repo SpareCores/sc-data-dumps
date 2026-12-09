@@ -7,7 +7,7 @@
     "instance_class": "db.c6gd.large"
   },
   "display_name": "db.c6gd.large",
-  "description": "Compute optimized (2 vCPU, 4.0 GiB RAM, 127 GB NVMe SSD)",
+  "description": "Compute optimized (2 vCPU, 4.0 GiB RAM, 118 GB NVMe SSD)",
   "family": "Compute Optimized",
   "series": "c6gd",
   "server_id": "c6gd.large",
@@ -36,7 +36,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 127,
+  "storage_size": 118,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

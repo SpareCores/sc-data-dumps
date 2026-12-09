@@ -7,7 +7,7 @@
     "instance_class": "db.m5d.24xlarge"
   },
   "display_name": "db.m5d.24xlarge",
-  "description": "General purpose (96 vCPU, 384.0 GiB RAM, 3865 GB NVMe SSD)",
+  "description": "General purpose (96 vCPU, 384.0 GiB RAM, 3600 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m5d",
   "server_id": "m5d.24xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 3865,
+  "storage_size": 3600,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

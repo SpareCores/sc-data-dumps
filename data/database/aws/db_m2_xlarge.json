@@ -7,7 +7,7 @@
     "instance_class": "db.m2.xlarge"
   },
   "display_name": "db.m2.xlarge",
-  "description": "Memory optimized (2 vCPU, 17.1 GiB RAM, 451 GB NVMe SSD)",
+  "description": "Memory optimized (2 vCPU, 17.1 GiB RAM, 420 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m2",
   "server_id": "m2.xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 451,
+  "storage_size": 420,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

@@ -7,7 +7,7 @@
     "instance_class": "db.r6id.xlarge"
   },
   "display_name": "db.r6id.xlarge",
-  "description": "Memory optimized (4 vCPU, 32.0 GiB RAM, 254 GB NVMe SSD)",
+  "description": "Memory optimized (4 vCPU, 32.0 GiB RAM, 237 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r6id",
   "server_id": "r6id.xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 254,
+  "storage_size": 237,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

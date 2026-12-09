@@ -7,7 +7,7 @@
     "instance_class": "db.m8gd.48xlarge"
   },
   "display_name": "db.m8gd.48xlarge",
-  "description": "Memory optimized (192 vCPU, 768.0 GiB RAM, 12241 GB NVMe SSD)",
+  "description": "Memory optimized (192 vCPU, 768.0 GiB RAM, 11400 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m8gd",
   "server_id": "m8gd.48xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 12241,
+  "storage_size": 11400,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

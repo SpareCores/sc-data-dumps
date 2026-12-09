@@ -7,7 +7,7 @@
     "instance_class": "db.m8gd.12xlarge"
   },
   "display_name": "db.m8gd.12xlarge",
-  "description": "Memory optimized (48 vCPU, 192.0 GiB RAM, 3060 GB NVMe SSD)",
+  "description": "Memory optimized (48 vCPU, 192.0 GiB RAM, 2850 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m8gd",
   "server_id": "m8gd.12xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 3060,
+  "storage_size": 2850,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

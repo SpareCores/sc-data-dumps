@@ -7,7 +7,7 @@
     "instance_class": "db.m5d.12xlarge"
   },
   "display_name": "db.m5d.12xlarge",
-  "description": "General purpose (48 vCPU, 192.0 GiB RAM, 1933 GB NVMe SSD)",
+  "description": "General purpose (48 vCPU, 192.0 GiB RAM, 1800 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m5d",
   "server_id": "m5d.12xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 1933,
+  "storage_size": 1800,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

@@ -7,7 +7,7 @@
     "instance_class": "db.c6gd.12xlarge"
   },
   "display_name": "db.c6gd.12xlarge",
-  "description": "Compute optimized (48 vCPU, 96.0 GiB RAM, 3060 GB NVMe SSD)",
+  "description": "Compute optimized (48 vCPU, 96.0 GiB RAM, 2850 GB NVMe SSD)",
   "family": "Compute Optimized",
   "series": "c6gd",
   "server_id": "c6gd.12xlarge",
@@ -36,7 +36,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 3060,
+  "storage_size": 2850,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

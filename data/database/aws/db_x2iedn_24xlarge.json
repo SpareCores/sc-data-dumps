@@ -7,7 +7,7 @@
     "instance_class": "db.x2iedn.24xlarge"
   },
   "display_name": "db.x2iedn.24xlarge",
-  "description": "Memory optimized (96 vCPU, 3072.0 GiB RAM, 3060 GB NVMe SSD)",
+  "description": "Memory optimized (96 vCPU, 3072.0 GiB RAM, 2850 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "x2iedn",
   "server_id": "x2iedn.24xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 3060,
+  "storage_size": 2850,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

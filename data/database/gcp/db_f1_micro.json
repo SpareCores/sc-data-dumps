@@ -36,7 +36,7 @@
   "ha_strategy": [
     "none"
   ],
-  "max_read_replicas": 0,
+  "max_read_replicas": 10,
   "custom_config": 1,
   "custom_extensions": 1,
   "storage_size": null,

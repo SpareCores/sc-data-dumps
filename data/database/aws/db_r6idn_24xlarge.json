@@ -7,7 +7,7 @@
     "instance_class": "db.r6idn.24xlarge"
   },
   "display_name": "db.r6idn.24xlarge",
-  "description": "Memory optimized (96 vCPU, 768.0 GiB RAM, 6120 GB NVMe SSD)",
+  "description": "Memory optimized (96 vCPU, 768.0 GiB RAM, 5700 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r6idn",
   "server_id": "r6idn.24xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 6120,
+  "storage_size": 5700,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

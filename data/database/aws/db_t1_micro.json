@@ -7,7 +7,7 @@
     "instance_class": "db.t1.micro"
   },
   "display_name": "db.t1.micro",
-  "description": "Micro instances (1 vCPU, 0.613 GiB RAM)",
+  "description": "Micro instances (1 vCPU, 0.61 GiB RAM)",
   "family": "General Purpose",
   "series": "t1",
   "server_id": "t1.micro",

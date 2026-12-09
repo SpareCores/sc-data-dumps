@@ -137,11 +137,11 @@
   "accelerator_family": null,
   "accelerator_model": null,
   "accelerators": [],
-  "storage_size": 700,
+  "storage_size": 752,
   "storage_type": "SSD",
   "storages": [
     {
-      "size": 700,
+      "size": 752,
       "storage_type": "ssd",
       "description": null,
       "read_iops_max": 100000,

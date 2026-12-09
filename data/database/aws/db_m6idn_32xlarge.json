@@ -7,7 +7,7 @@
     "instance_class": "db.m6idn.32xlarge"
   },
   "display_name": "db.m6idn.32xlarge",
-  "description": "General purpose (128 vCPU, 512.0 GiB RAM, 8160 GB NVMe SSD)",
+  "description": "General purpose (128 vCPU, 512.0 GiB RAM, 7600 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m6idn",
   "server_id": "m6idn.32xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 8160,
+  "storage_size": 7600,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

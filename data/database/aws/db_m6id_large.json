@@ -7,7 +7,7 @@
     "instance_class": "db.m6id.large"
   },
   "display_name": "db.m6id.large",
-  "description": "General purpose (2 vCPU, 8.0 GiB RAM, 127 GB NVMe SSD)",
+  "description": "General purpose (2 vCPU, 8.0 GiB RAM, 118 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m6id",
   "server_id": "m6id.large",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 127,
+  "storage_size": 118,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

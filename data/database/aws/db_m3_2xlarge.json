@@ -7,7 +7,7 @@
     "instance_class": "db.m3.2xlarge"
   },
   "display_name": "db.m3.2xlarge",
-  "description": "General purpose (8 vCPU, 30.0 GiB RAM, 172 GB NVMe SSD)",
+  "description": "General purpose (8 vCPU, 30.0 GiB RAM, 160 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m3",
   "server_id": "m3.2xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 172,
+  "storage_size": 160,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

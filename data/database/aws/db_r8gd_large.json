@@ -7,7 +7,7 @@
     "instance_class": "db.r8gd.large"
   },
   "display_name": "db.r8gd.large",
-  "description": "Memory optimized (2 vCPU, 16.0 GiB RAM, 127 GB NVMe SSD)",
+  "description": "Memory optimized (2 vCPU, 16.0 GiB RAM, 118 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r8gd",
   "server_id": "r8gd.large",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 127,
+  "storage_size": 118,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

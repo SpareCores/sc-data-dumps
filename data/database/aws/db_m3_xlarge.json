@@ -7,7 +7,7 @@
     "instance_class": "db.m3.xlarge"
   },
   "display_name": "db.m3.xlarge",
-  "description": "General purpose (4 vCPU, 15.0 GiB RAM, 86 GB NVMe SSD)",
+  "description": "General purpose (4 vCPU, 15.0 GiB RAM, 80 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m3",
   "server_id": "m3.xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 86,
+  "storage_size": 80,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

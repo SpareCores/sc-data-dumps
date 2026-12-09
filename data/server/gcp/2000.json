@@ -9,7 +9,7 @@
   "display_name": "g1-small",
   "description": "1 vCPU (shared physical core) and 1.7 GB RAM",
   "family": "General Purpose",
-  "series": "g1",
+  "series": "n1",
   "vcpus": 1,
   "hypervisor": "KVM",
   "cpu_allocation": "SHARED",

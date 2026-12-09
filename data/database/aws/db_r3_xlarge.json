@@ -7,7 +7,7 @@
     "instance_class": "db.r3.xlarge"
   },
   "display_name": "db.r3.xlarge",
-  "description": "Memory optimized (4 vCPU, 30.5 GiB RAM, 86 GB NVMe SSD)",
+  "description": "Memory optimized (4 vCPU, 30.5 GiB RAM, 80 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r3",
   "server_id": "r3.xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 86,
+  "storage_size": 80,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

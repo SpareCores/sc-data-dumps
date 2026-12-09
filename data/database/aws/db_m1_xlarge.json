@@ -7,7 +7,7 @@
     "instance_class": "db.m1.xlarge"
   },
   "display_name": "db.m1.xlarge",
-  "description": "General purpose (4 vCPU, 15.0 GiB RAM, 1804 GB NVMe SSD)",
+  "description": "General purpose (4 vCPU, 15.0 GiB RAM, 1680 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m1",
   "server_id": "m1.xlarge",
@@ -37,7 +37,7 @@
   "max_read_replicas": 0,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 1804,
+  "storage_size": 1680,
   "storage_extra_min": null,
   "storage_extra_max": null,
   "storage_extra_autosize": 0,

@@ -7,7 +7,7 @@
     "instance_class": "db.r6gd.2xlarge"
   },
   "display_name": "db.r6gd.2xlarge",
-  "description": "Memory optimized (8 vCPU, 64.0 GiB RAM, 510 GB NVMe SSD)",
+  "description": "Memory optimized (8 vCPU, 64.0 GiB RAM, 474 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r6gd",
   "server_id": "r6gd.2xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 510,
+  "storage_size": 474,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,

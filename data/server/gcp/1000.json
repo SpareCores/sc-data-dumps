@@ -9,7 +9,7 @@
   "display_name": "f1-micro",
   "description": "1 vCPU (shared physical core) and 0.6 GB RAM",
   "family": "General Purpose",
-  "series": "f1",
+  "series": "n1",
   "vcpus": 1,
   "hypervisor": "KVM",
   "cpu_allocation": "SHARED",

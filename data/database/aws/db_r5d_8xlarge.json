@@ -7,7 +7,7 @@
     "instance_class": "db.r5d.8xlarge"
   },
   "display_name": "db.r5d.8xlarge",
-  "description": "Memory optimized (32 vCPU, 256.0 GiB RAM, 1288 GB NVMe SSD)",
+  "description": "Memory optimized (32 vCPU, 256.0 GiB RAM, 1200 GB NVMe SSD)",
   "family": "Memory Optimized",
   "series": "r5d",
   "server_id": "r5d.8xlarge",
@@ -38,7 +38,7 @@
   "max_read_replicas": 15,
   "custom_config": 1,
   "custom_extensions": 1,
-  "storage_size": 1288,
+  "storage_size": 1200,
   "storage_extra_min": 5,
   "storage_extra_max": 70369,
   "storage_extra_autosize": 1,
