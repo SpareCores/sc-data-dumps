@@ -55,9 +55,7 @@
   "compatible_storage_ids": [
     "cloud_efficiency"
   ],
-  "bootable_storage_ids": [
-    "cloud_efficiency"
-  ],
+  "bootable_storage_ids": null,
   "network_speed_baseline": null,
   "network_speed_max": null,
   "network_storage_speed_baseline": null,
