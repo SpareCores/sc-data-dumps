@@ -30,8 +30,8 @@
     "azure-mgmt-resource-subscriptions==1.0.0",
     "babel==2.19.0",
     "backrefs==8.3.1",
-    "boto3==1.44.20",
-    "botocore==1.44.20",
+    "boto3==1.44.21",
+    "botocore==1.44.21",
     "cachier==4.2.0",
     "cairocffi==1.7.1",
     "cairosvg==2.9.1",
@@ -50,7 +50,7 @@
     "ghp-import==2.1.0",
     "google-api-core==2.46.0",
     "google-api-python-client==2.204.0",
-    "google-auth==2.63.3",
+    "google-auth==2.63.4",
     "google-auth-httplib2==0.4.4",
     "google-cloud==0.34.0",
     "google-cloud-billing==1.21.0",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261208214721",
-    "NEWVERSIONDATE": "v0.13.1+20261208214721 (Dec 08, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 40 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48134562371",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48134562371"
+    "NEWVERSION": "v0.13.1+20261209014123",
+    "NEWVERSIONDATE": "v0.13.1+20261209014123 (Dec 09, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 42 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48180246007",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48180246007"
   },
-  "timestamp": "2026-12-08T21:47:21Z"
+  "timestamp": "2026-12-09T01:41:23Z"
 }

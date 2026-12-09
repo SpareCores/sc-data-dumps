@@ -1,3 +1,54 @@
+## v0.13.1+20261209014123 (Dec 09, 2026)
+
+This is an automated release with 42 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48180246007
+
+
+### server
+
+- Update: alicloud/ecs.c1.large
+- Update: alicloud/ecs.c2.large
+- Update: alicloud/ecs.c2.medium
+- Update: alicloud/ecs.c2.xlarge
+- Update: alicloud/ecs.c6.2xlarge
+- Update: alicloud/ecs.c6a.32xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.large
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.g6.2xlarge
+- Update: alicloud/ecs.g6a.32xlarge
+- Update: alicloud/ecs.m1.medium
+- Update: alicloud/ecs.m1.xlarge
+- Update: alicloud/ecs.m2.medium
+- Update: alicloud/ecs.m2.xlarge
+- Update: alicloud/ecs.s2.2xlarge
+- Update: alicloud/ecs.s2.small
+- Update: alicloud/ecs.u0.c1m8.2xlarge
+- Update: alicloud/ecs.u0.c1m8.xlarge
+- Update: aws/c6id.xlarge
+- Update: aws/c7gd.2xlarge
+- Update: aws/c7gd.xlarge
+- Update: aws/g7.24xlarge
+- Update: aws/i8g.large
+- Update: aws/m7gd.large
+- Update: aws/m7gd.xlarge
+- Update: aws/m7i-flex.large
+- Update: aws/r5d.metal
+- Update: aws/r8gd.large
+- Update: aws/t8i.micro
+- Update: azure/Standard_HB120-16rs_v2
+- Update: azure/Standard_HB120-32rs_v2
+- Update: azure/Standard_HB120-64rs_v2
+- Update: azure/Standard_HB120-96rs_v2
+- Update: azure/Standard_HB120rs_v2
+- Update: ovh/b2-7
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+- Update: upcloud/PREMIUM-48xCPU-256GB
+
 ## v0.13.1+20261208214721 (Dec 08, 2026)
 
 This is an automated release with 40 new/updated/deleted resources.

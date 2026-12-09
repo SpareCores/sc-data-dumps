@@ -60,6 +60,7 @@
     "lm",
     "rep_good",
     "nopl",
+    "xtopology",
     "cpuid",
     "extd_apicid",
     "tsc_known_freq",
@@ -101,6 +102,7 @@
     "avx2",
     "smep",
     "bmi2",
+    "erms",
     "invpcid",
     "avx512f",
     "avx512dq",
@@ -139,6 +141,7 @@
     "rdpid",
     "movdiri",
     "movdir64b",
+    "fsrm",
     "avx512_vp2intersect",
     "arch_capabilities"
   ],
@@ -191,7 +194,7 @@
   "inbound_traffic": 0.0,
   "outbound_traffic": 21504.0,
   "ipv4": 1,
-  "average_time_to_start": 79.5,
+  "average_time_to_start": 100.0,
   "retirement_date": null,
   "status": "ACTIVE"
 }
