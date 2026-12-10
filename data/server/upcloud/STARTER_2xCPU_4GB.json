@@ -182,7 +182,8 @@
     "hdd"
   ],
   "bootable_storage_ids": [
-    "standard"
+    "standard",
+    "hdd"
   ],
   "network_speed_baseline": null,
   "network_speed_max": null,

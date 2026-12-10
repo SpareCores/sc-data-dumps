@@ -143,8 +143,6 @@
   "storage_read_throughput_max": null,
   "storage_write_throughput_max": null,
   "compatible_storage_ids": [
-    "30014",
-    "30017",
     "30012",
     "30013",
     "30001",

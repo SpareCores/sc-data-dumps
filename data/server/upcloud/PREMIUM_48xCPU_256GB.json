@@ -185,7 +185,9 @@
     "hdd"
   ],
   "bootable_storage_ids": [
-    "maxiops"
+    "maxiops",
+    "standard",
+    "hdd"
   ],
   "network_speed_baseline": null,
   "network_speed_max": null,

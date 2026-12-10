@@ -52,8 +52,12 @@
   "storage_write_iops_max": null,
   "storage_read_throughput_max": null,
   "storage_write_throughput_max": null,
-  "compatible_storage_ids": null,
-  "bootable_storage_ids": null,
+  "compatible_storage_ids": [
+    "cloud_efficiency"
+  ],
+  "bootable_storage_ids": [
+    "cloud_efficiency"
+  ],
   "network_speed_baseline": null,
   "network_speed_max": null,
   "network_storage_speed_baseline": null,

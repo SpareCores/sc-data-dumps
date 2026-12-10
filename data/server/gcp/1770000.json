@@ -53,7 +53,8 @@
   "storage_read_throughput_max": null,
   "storage_write_throughput_max": null,
   "compatible_storage_ids": [
-    "30014"
+    "30014",
+    "30013"
   ],
   "bootable_storage_ids": [
     "30014"
