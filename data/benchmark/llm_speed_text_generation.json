@@ -4,7 +4,7 @@
   "subcategory": "Text generation",
   "source": {
     "images": [
-      "ghcr.io/sparecores/benchmark-llm:main"
+      "ghcr.io/sparecores/benchmark-llm:llama-b4753"
     ],
     "inspector_tasks": [
       "llm"
