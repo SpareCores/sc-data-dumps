@@ -40,13 +40,13 @@
   "accelerator_count": 16.0,
   "accelerator_memory_min": 147456,
   "accelerator_memory_total": 2359296,
-  "accelerator_type": "GPU",
-  "accelerator_manufacturer": "Annapurna",
+  "accelerator_type": "NPU",
+  "accelerator_manufacturer": "AWS",
   "accelerator_family": null,
   "accelerator_model": "Trainium3",
   "accelerators": [
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -58,7 +58,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -70,7 +70,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -82,7 +82,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -94,7 +94,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -106,7 +106,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -118,7 +118,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -130,7 +130,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -142,7 +142,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -154,7 +154,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -166,7 +166,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -178,7 +178,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -190,7 +190,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -202,7 +202,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -214,7 +214,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,
@@ -226,7 +226,7 @@
       "video_clock": null
     },
     {
-      "manufacturer": "Annapurna",
+      "manufacturer": "AWS",
       "family": null,
       "model": "Trainium3",
       "memory": 147456,

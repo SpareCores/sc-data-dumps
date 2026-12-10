@@ -1,3 +1,39 @@
+## v0.13.1+20261210235805 (Dec 10, 2026)
+
+This is an automated release with 27 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48647916941
+
+
+### server
+
+- Update: aws/trn3.48xlarge
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+- Update: vultr/vx1-c-16c-32g
+- Update: vultr/vx1-c-16c-32g-960s
+- Update: vultr/vx1-c-192c-384g
+- Update: vultr/vx1-c-192c-384g-11520s
+- Update: vultr/vx1-c-2c-4g
+- Update: vultr/vx1-c-2c-4g-120s
+- Update: vultr/vx1-c-32c-64g
+- Update: vultr/vx1-c-32c-64g-1920s
+- Update: vultr/vx1-c-48c-96g
+- Update: vultr/vx1-c-48c-96g-2880s
+- Update: vultr/vx1-c-4c-8g
+- Update: vultr/vx1-c-4c-8g-240s
+- Update: vultr/vx1-c-64c-128g
+- Update: vultr/vx1-c-64c-128g-3840s
+- Update: vultr/vx1-c-8c-16g
+- Update: vultr/vx1-c-8c-16g-480s
+- Update: vultr/vx1-c-96c-192g
+- Update: vultr/vx1-c-96c-192g-5760s
+
 ## v0.13.1+20261210204214 (Dec 10, 2026)
 
 This is an automated release with 29 new/updated/deleted resources.
