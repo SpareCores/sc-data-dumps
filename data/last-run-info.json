@@ -12,7 +12,7 @@
     "alibabacloud-ecs20140526==7.12.0",
     "alibabacloud-gateway-pop==0.1.8",
     "alibabacloud-gateway-spi==0.0.4",
-    "alibabacloud-rds20140815==16.2.2",
+    "alibabacloud-rds20140815==16.3.0",
     "alibabacloud-tea==0.4.3",
     "alibabacloud-tea-openapi==0.4.8",
     "alibabacloud-tea-util==0.3.15",
@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261210081813",
-    "NEWVERSIONDATE": "v0.13.1+20261210081813 (Dec 10, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 32 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48479776846",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48479776846"
+    "NEWVERSION": "v0.13.1+20261210120400",
+    "NEWVERSIONDATE": "v0.13.1+20261210120400 (Dec 10, 2026)",
+    "CHANGESFOUND": "\\nThis is an automated release with 14 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/48514852060",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/48514852060"
   },
-  "timestamp": "2026-12-10T08:18:13Z"
+  "timestamp": "2026-12-10T12:04:00Z"
 }
