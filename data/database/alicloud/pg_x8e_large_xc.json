@@ -5,8 +5,8 @@
   "api_reference": "pg.x8e.large.xc",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "category": "cluster",
-    "instance_type": "pg.x8e.large.xc"
+    "instance_type": "pg.x8e.large.xc",
+    "category": "cluster"
   },
   "display_name": "pg.x8e.large.xc",
   "description": "Dedicated Cluster Edition (4 vCPUs, 32 GiB RAM, ARM)",

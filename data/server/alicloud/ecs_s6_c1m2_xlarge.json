@@ -59,7 +59,8 @@
     "cloud_essd-pl3",
     "cloud_auto",
     "cloud_ssd",
-    "cloud_efficiency"
+    "cloud_efficiency",
+    "cloud"
   ],
   "bootable_storage_ids": [
     "cloud_essd-pl0",
