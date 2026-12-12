@@ -1,3 +1,9 @@
+## v0.13.1+20261213004748 (Dec 13, 2026)
+
+This is an automated release with 0 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/49040292020
+
+
 ## v0.13.1+20261212233716 (Dec 12, 2026)
 
 This is an automated release with 16 new/updated/deleted resources.
