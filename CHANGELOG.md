@@ -1,3 +1,16 @@
+## v0.13.1+20261214013222 (Dec 14, 2026)
+
+This is an automated release with 4 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/49172595678
+
+
+### server
+
+- Update: alicloud/ecs.ebmg8y.32xlarge
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+
 ## v0.13.1+20261213215501 (Dec 13, 2026)
 
 This is an automated release with 8 new/updated/deleted resources.
