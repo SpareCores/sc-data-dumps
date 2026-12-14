@@ -5,8 +5,8 @@
   "api_reference": "pg.n4.6c.1m",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "instance_type": "pg.n4.6c.1m",
-    "category": "Basic"
+    "category": "Basic",
+    "instance_type": "pg.n4.6c.1m"
   },
   "display_name": "pg.n4.6c.1m",
   "description": "General Purpose Basic Edition (6 vCPUs, 24 GiB RAM)",

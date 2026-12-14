@@ -5,8 +5,8 @@
   "api_reference": "pg.n2m.4c.2m",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "instance_type": "pg.n2m.4c.2m",
-    "category": "HighAvailability"
+    "category": "HighAvailability",
+    "instance_type": "pg.n2m.4c.2m"
   },
   "display_name": "pg.n2m.4c.2m",
   "description": "General Purpose High-availability Edition (4 vCPUs, 8 GiB RAM, ARM)",
