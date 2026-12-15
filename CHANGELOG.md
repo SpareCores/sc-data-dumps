@@ -1,3 +1,78 @@
+## v0.13.1+20261215182658 (Dec 15, 2026)
+
+This is an automated release with 66 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/49571814072
+
+
+### server
+
+- Update: alicloud/ecs.c1.large
+- Update: alicloud/ecs.c2.large
+- Update: alicloud/ecs.c2.medium
+- Update: alicloud/ecs.d1.4xlarge
+- Update: alicloud/ecs.d1.6xlarge
+- Update: alicloud/ecs.d1.8xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.large
+- Update: alicloud/ecs.ebmg8y.32xlarge
+- Update: alicloud/ecs.ebmgn7ix.32xlarge
+- Update: alicloud/ecs.ebmhfr6.20xlarge
+- Update: alicloud/ecs.gn5i-c16g1.4xlarge
+- Update: alicloud/ecs.gn5i-c2g1.large
+- Update: alicloud/ecs.gn5i-c4g1.xlarge
+- Update: alicloud/ecs.gn5i-c8g1.2xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.gn8v-4x.24xlarge
+- Update: alicloud/ecs.gn8v-4x.8xlarge
+- Update: alicloud/ecs.gn8v.4xlarge
+- Update: alicloud/ecs.gn8v.6xlarge
+- Update: alicloud/ecs.m1.medium
+- Update: alicloud/ecs.m1.xlarge
+- Update: alicloud/ecs.m2.medium
+- Update: alicloud/ecs.s2.2xlarge
+- Update: alicloud/ecs.s2.small
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: aws/c5.9xlarge
+- Update: aws/c5d.xlarge
+- Update: aws/c5.xlarge
+- Update: aws/c6a.xlarge
+- Update: aws/c6gd.xlarge
+- Update: aws/c6gn.xlarge
+- Update: aws/c6g.xlarge
+- Update: aws/c7a.xlarge
+- Update: aws/c7g.2xlarge
+- Update: aws/c7g.xlarge
+- Update: aws/c7i-flex.xlarge
+- Update: aws/c7i.xlarge
+- Update: aws/c8gd.2xlarge
+- Update: aws/c8gd.xlarge
+- Update: aws/c8gn.2xlarge
+- Update: aws/d3.8xlarge
+- Update: aws/i2.4xlarge
+- Update: aws/i4i.metal
+- Update: aws/i7ie.48xlarge
+- Update: aws/i7ie.metal-48xl
+- Update: aws/m6gd.large
+- Update: aws/m6in.large
+- Update: aws/m8gd.large
+- Update: aws/m8gd.xlarge
+- Update: aws/m8id.large
+- Update: aws/m9gd.2xlarge
+- Update: aws/m9gd.large
+- Update: aws/r3.4xlarge
+- Update: aws/r3.8xlarge
+- Update: aws/r7gd.large
+- Update: aws/r7g.large
+- Update: aws/r7i.48xlarge
+- Update: aws/r8g.large
+- Update: aws/t4g.large
+- Update: aws/t4g.micro
+- Update: oci/VM.Standard.A1.Flex.4-8
+- Update: upcloud/GPU-28xCPU-240GB-1xB300
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+- Update: vultr/vc2-4c-8gb
+
 ## v0.13.1+20261215144325 (Dec 15, 2026)
 
 This is an automated release with 23 new/updated/deleted resources.
