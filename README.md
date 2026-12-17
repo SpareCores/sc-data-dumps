@@ -75,7 +75,7 @@ original commit hash and URL on GitHub.
 
 ## Further References
 
-- [`sparecores-crawler` documentation](https://sparecores.github.io/sc-crawler/)
+- [`sparecores-crawler` documentation](https://docs.sparecores.com/crawler)
 - [Database schemas](https://dbdocs.io/spare-cores/sc-crawler)
 - Latest database dumps under [BSL 1.1 license](https://sparecores.com/legal/license-bsl):
 
