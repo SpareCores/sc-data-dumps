@@ -7,7 +7,7 @@
     "instance_class": "db.m8gd.8xlarge"
   },
   "display_name": "db.m8gd.8xlarge",
-  "description": "Memory optimized (32 vCPU, 128.0 GiB RAM, 1900 GB NVMe SSD)",
+  "description": "General purpose (32 vCPU, 128.0 GiB RAM, 1900 GB NVMe SSD)",
   "family": "General Purpose",
   "series": "m8gd",
   "server_id": "m8gd.8xlarge",

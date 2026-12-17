@@ -1,3 +1,38 @@
+## v0.13.1+20261217221421 (Dec 17, 2026)
+
+This is an automated release with 23 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50134438420
+
+
+### server
+
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.gn8v-4x.24xlarge
+- Update: alicloud/ecs.gn8v-4x.8xlarge
+- Update: alicloud/ecs.r8a.32xlarge
+- Update: alicloud/ecs.s6-c1m4.small
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-3xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-3xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-3xL40S
+- Update: upcloud/GPU-96xCPU-960GB-4xB200
+- Update: vultr/vbm-8c-128gb-amd
+
+### database
+
+- Update: aws/db.m8gd.12xlarge
+- Update: aws/db.m8gd.16xlarge
+- Update: aws/db.m8gd.24xlarge
+- Update: aws/db.m8gd.2xlarge
+- Update: aws/db.m8gd.48xlarge
+- Update: aws/db.m8gd.4xlarge
+- Update: aws/db.m8gd.8xlarge
+- Update: aws/db.m8gd.large
+- Update: aws/db.m8gd.xlarge
+
 ## v0.13.1+20261217183118 (Dec 17, 2026)
 
 This is an automated release with 12 new/updated/deleted resources.
