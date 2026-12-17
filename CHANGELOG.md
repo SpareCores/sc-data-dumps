@@ -1,3 +1,24 @@
+## v0.13.1+20261217183118 (Dec 17, 2026)
+
+This is an automated release with 12 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50084340249
+
+
+### server
+
+- Update: alicloud/ecs.c6a.16xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.gn6e-c12g1.24xlarge
+- Update: alicloud/ecs.gn6v-c10g1.20xlarge
+- Update: alicloud/ecs.gn6v-c8g1.16xlarge
+- Update: alicloud/ecs.hfg6.6xlarge
+- Update: alicloud/ecs.r6a.16xlarge
+- Update: alicloud/ecs.t1.small
+- Update: upcloud/GPU-12xCPU-128GB-2xL40S
+- Update: upcloud/GPU-16xCPU-192GB-2xL40S
+- Update: upcloud/GPU-20xCPU-256GB-2xL40S
+- Update: upcloud/GPU-32xCPU-384GB-2xL40S
+
 ## v0.13.1+20261217143650 (Dec 17, 2026)
 
 This is an automated release with 19 new/updated/deleted resources.
