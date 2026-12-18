@@ -90,6 +90,6 @@
   "outbound_traffic": 0.0,
   "ipv4": 0,
   "average_time_to_start": null,
-  "retirement_date": null,
+  "retirement_date": "2026-12-06",
   "status": "RETIRED"
 }
