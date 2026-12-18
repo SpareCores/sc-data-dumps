@@ -1,3 +1,85 @@
+## v0.13.1+20261219002224 (Dec 19, 2026)
+
+This is an automated release with 73 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50388724242
+
+
+### server
+
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.ebmgn9gc.64xlarge
+- Update: alicloud/ecs.gn8te.8xlarge
+- Update: alicloud/ecs.gn8v-2x.12xlarge
+- Update: alicloud/ecs.gn8v-2x.8xlarge
+- Update: alicloud/ecs.hfc6.10xlarge
+- Update: alicloud/ecs.hfc6.8xlarge
+- Update: alicloud/ecs.r8a.32xlarge
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: aws/a1.2xlarge
+- Update: aws/a1.4xlarge
+- Update: aws/a1.large
+- Update: aws/a1.medium
+- Update: aws/a1.metal
+- Update: aws/a1.xlarge
+- Update: aws/f1.16xlarge
+- Update: aws/f1.2xlarge
+- Update: aws/f1.4xlarge
+- Update: aws/g3.16xlarge
+- Update: aws/g3.4xlarge
+- Update: aws/g3.8xlarge
+- Update: aws/g3s.xlarge
+- Update: aws/g4ad.16xlarge
+- Update: aws/g4ad.2xlarge
+- Update: aws/g4ad.4xlarge
+- Update: aws/g4ad.8xlarge
+- Update: aws/g4ad.xlarge
+- Update: aws/p3.16xlarge
+- Update: aws/p3.2xlarge
+- Update: aws/p3.8xlarge
+- Update: upcloud/12xCPU-48GB
+- Update: upcloud/16xCPU-64GB
+- Update: upcloud/1xCPU-1GB
+- Update: upcloud/1xCPU-2GB
+- Update: upcloud/24xCPU-96GB
+- Update: upcloud/2xCPU-2GB
+- Update: upcloud/2xCPU-4GB
+- Update: upcloud/32xCPU-128GB
+- Update: upcloud/38xCPU-192GB
+- Update: upcloud/48xCPU-256GB
+- Update: upcloud/4xCPU-8GB
+- Update: upcloud/64xCPU-384GB
+- Update: upcloud/6xCPU-16GB
+- Update: upcloud/80xCPU-512GB
+- Update: upcloud/8xCPU-32GB
+- Update: upcloud/DEV-1xCPU-1GB
+- Update: upcloud/DEV-1xCPU-1GB-10GB
+- Update: upcloud/DEV-1xCPU-2GB
+- Update: upcloud/DEV-1xCPU-4GB
+- Update: upcloud/DEV-2xCPU-16GB
+- Update: upcloud/DEV-2xCPU-4GB
+- Update: upcloud/DEV-2xCPU-8GB
+- Update: upcloud/GPU-28xCPU-240GB-1xB300
+- Update: upcloud/GPU-64xCPU-320GB-4xRTXPRO6000
+- Update: upcloud/HICPU-16xCPU-24GB
+- Update: upcloud/HICPU-16xCPU-32GB
+- Update: upcloud/HICPU-32xCPU-48GB
+- Update: upcloud/HICPU-32xCPU-64GB
+- Update: upcloud/HICPU-64xCPU-128GB
+- Update: upcloud/HICPU-64xCPU-96GB
+- Update: upcloud/HICPU-8xCPU-12GB
+- Update: upcloud/HICPU-8xCPU-16GB
+- Update: upcloud/HIMEM-12xCPU-256GB
+- Update: upcloud/HIMEM-16xCPU-384GB
+- Update: upcloud/HIMEM-24xCPU-512GB
+- Update: upcloud/HIMEM-2xCPU-16GB
+- Update: upcloud/HIMEM-2xCPU-8GB
+- Update: upcloud/HIMEM-4xCPU-32GB
+- Update: upcloud/HIMEM-4xCPU-64GB
+- Update: upcloud/HIMEM-6xCPU-128GB
+- Update: upcloud/HIMEM-8xCPU-192GB
+
 ## v0.13.1+20261218214815 (Dec 18, 2026)
 
 This is an automated release with 0 new/updated/deleted resources.

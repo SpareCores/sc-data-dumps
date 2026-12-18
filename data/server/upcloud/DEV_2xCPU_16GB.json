@@ -168,6 +168,6 @@
   "outbound_traffic": 4096.0,
   "ipv4": 1,
   "average_time_to_start": null,
-  "retirement_date": null,
+  "retirement_date": "2026-04-16",
   "status": "RETIRED"
 }
