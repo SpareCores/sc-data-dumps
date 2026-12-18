@@ -1,3 +1,61 @@
+## v0.13.1+20261218140042 (Dec 18, 2026)
+
+This is an automated release with 49 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50279466388
+
+
+### server
+
+- New: ovh/b4-1000
+- New: ovh/b4-128
+- New: ovh/b4-16
+- New: ovh/b4-256
+- New: ovh/b4-32
+- New: ovh/b4-512
+- New: ovh/b4-64
+- New: ovh/b4-8
+- New: ovh/c4-128
+- New: ovh/c4-16
+- New: ovh/c4-256
+- New: ovh/c4-32
+- New: ovh/c4-4
+- New: ovh/c4-512
+- New: ovh/c4-64
+- New: ovh/c4-8
+- New: ovh/r4-128
+- New: ovh/r4-16
+- New: ovh/r4-256
+- New: ovh/r4-32
+- New: ovh/r4-512
+- New: ovh/r4-64
+- Update: alicloud/ecs.c6e.13xlarge
+- Update: alicloud/ecs.e4.2xlarge
+- Update: alicloud/ecs.e4.large
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.e4.xlarge
+- Update: alicloud/ecs.g6a.32xlarge
+- Update: alicloud/ecs.gn6v-c10g1.20xlarge
+- Update: alicloud/ecs.gn6v-c8g1.16xlarge
+- Update: alicloud/ecs.gn8ia-2x.8xlarge
+- Update: alicloud/ecs.gn8is-8x.32xlarge
+- Update: alicloud/ecs.gn8t-8x.32xlarge
+- Update: alicloud/ecs.gn8v-4x.24xlarge
+- Update: alicloud/ecs.gn8v-4x.8xlarge
+- Update: alicloud/ecs.hfc6.6xlarge
+- Update: alicloud/ecs.hfc6.8xlarge
+- Update: alicloud/ecs.hfg6.6xlarge
+- Update: alicloud/ecs.hfg6.8xlarge
+- Update: alicloud/ecs.hfr6.3xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: alicloud/ecs.r5.16xlarge
+- Update: alicloud/ecs.r8a.32xlarge
+- Update: alicloud/ecs.sgn8ia-m48.24xlarge
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: upcloud/GPU-28xCPU-240GB-1xB300
+- Update: vultr/vbm-64c-1536gb-amd
+
 ## v0.13.1+20261218102038 (Dec 18, 2026)
 
 This is an automated release with 22 new/updated/deleted resources.
