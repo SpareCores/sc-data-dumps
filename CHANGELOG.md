@@ -1,3 +1,43 @@
+## v0.13.1+20261219043014 (Dec 19, 2026)
+
+This is an automated release with 25 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50420763793
+
+
+### region
+
+- Update: alicloud/ap-southeast-6
+
+### zone
+
+- Update: alicloud/ap-southeast-6/ap-southeast-6a
+- Update: alicloud/ap-southeast-6/ap-southeast-6b
+
+### server
+
+- New: oci/VM.Standard4.Ax.Flex.32-512
+- New: oci/VM.Standard4.Ax.Flex.64-256
+- New: oci/VM.Standard4.Ax.Flex.64-512
+- New: oci/VM.Standard4.Ax.Flex.64-1024
+- New: oci/VM.Standard4.Ax.Flex.117-468
+- New: oci/VM.Standard4.Ax.Flex.117-936
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.hfc6.10xlarge
+- Update: alicloud/ecs.hfc6.8xlarge
+- Update: alicloud/ecs.r5.16xlarge
+- Update: alicloud/ecs.r8a.32xlarge
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: azure/Standard_D96pds_v6
+- Update: azure/Standard_D96ps_v6
+- Update: azure/Standard_E48pds_v6
+- Update: azure/Standard_E48ps_v6
+- Update: azure/Standard_E64pds_v6
+- Update: azure/Standard_E64ps_v6
+- Update: azure/Standard_E96pds_v6
+- Update: azure/Standard_E96ps_v6
+- Update: vultr/vbm-64c-1536gb-amd
+
 ## v0.13.1+20261219002224 (Dec 19, 2026)
 
 This is an automated release with 73 new/updated/deleted resources.
