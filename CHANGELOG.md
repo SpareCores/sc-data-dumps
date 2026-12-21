@@ -1,3 +1,77 @@
+## v0.13.1+20261221035854 (Dec 21, 2026)
+
+This is an automated release with 65 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/50701028004
+
+
+### server
+
+- Update: alicloud/ecs.hfg6.4xlarge
+- Update: alicloud/ecs.hfr6.4xlarge
+- Update: azure/Standard_D128pds_v7
+- Update: azure/Standard_D128plds_v7
+- Update: azure/Standard_D128pls_v7
+- Update: azure/Standard_D128ps_v7
+- Update: azure/Standard_D16pds_v7
+- Update: azure/Standard_D16plds_v7
+- Update: azure/Standard_D16pls_v7
+- Update: azure/Standard_D16ps_v7
+- Update: azure/Standard_D1pds_v7
+- Update: azure/Standard_D1plds_v7
+- Update: azure/Standard_D1pls_v7
+- Update: azure/Standard_D1ps_v7
+- Update: azure/Standard_D2pds_v7
+- Update: azure/Standard_D2plds_v7
+- Update: azure/Standard_D2pls_v7
+- Update: azure/Standard_D2ps_v7
+- Update: azure/Standard_D32pds_v7
+- Update: azure/Standard_D32plds_v7
+- Update: azure/Standard_D32pls_v7
+- Update: azure/Standard_D32ps_v7
+- Update: azure/Standard_D48pds_v7
+- Update: azure/Standard_D48plds_v7
+- Update: azure/Standard_D48pls_v7
+- Update: azure/Standard_D48ps_v7
+- Update: azure/Standard_D4pds_v7
+- Update: azure/Standard_D4plds_v7
+- Update: azure/Standard_D4pls_v7
+- Update: azure/Standard_D4ps_v7
+- Update: azure/Standard_D64pds_v7
+- Update: azure/Standard_D64plds_v7
+- Update: azure/Standard_D64pls_v7
+- Update: azure/Standard_D64ps_v7
+- Update: azure/Standard_D8pds_v7
+- Update: azure/Standard_D8plds_v7
+- Update: azure/Standard_D8pls_v7
+- Update: azure/Standard_D8ps_v7
+- Update: azure/Standard_D96pds_v7
+- Update: azure/Standard_D96plds_v7
+- Update: azure/Standard_D96pls_v7
+- Update: azure/Standard_D96ps_v7
+- Update: azure/Standard_E128pds_v7
+- Update: azure/Standard_E128ps_v7
+- Update: azure/Standard_E16pds_v7
+- Update: azure/Standard_E16ps_v7
+- Update: azure/Standard_E1pds_v7
+- Update: azure/Standard_E1ps_v7
+- Update: azure/Standard_E2pds_v7
+- Update: azure/Standard_E2ps_v7
+- Update: azure/Standard_E32pds_v7
+- Update: azure/Standard_E32ps_v7
+- Update: azure/Standard_E48pds_v7
+- Update: azure/Standard_E48ps_v7
+- Update: azure/Standard_E4pds_v7
+- Update: azure/Standard_E4ps_v7
+- Update: azure/Standard_E64pds_v7
+- Update: azure/Standard_E64ps_v7
+- Update: azure/Standard_E8pds_v7
+- Update: azure/Standard_E8ps_v7
+- Update: azure/Standard_E96pds_v7
+- Update: azure/Standard_E96ps_v7
+- Update: upcloud/GPU-128xCPU-640GB-8xRTXPRO6000
+- Update: upcloud/GPU-24xCPU-480GB-2xH100
+- Update: vultr/vbm-64c-1536gb-amd
+
 ## v0.13.1+20261221001346 (Dec 21, 2026)
 
 This is an automated release with 69 new/updated/deleted resources.
