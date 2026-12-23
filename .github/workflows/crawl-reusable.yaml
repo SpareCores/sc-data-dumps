@@ -150,6 +150,18 @@ jobs:
           CDN_BUCKET: ${{ vars.CDN_BUCKET }}
           CLOUDFRONT_DISTRIBUTION_ID: ${{ vars.CLOUDFRONT_DISTRIBUTION_ID }}
         run: |
+          # the published dumps have no content hashes, as only the crawler uses them:
+          # empty content_hash in every table and the zzz_table_versions table
+          empty_content_hashes() {
+            sqlite3 "$1" "
+              SELECT 'UPDATE \"' || m.name || '\" SET content_hash = NULL;'
+              FROM sqlite_master m, pragma_table_info(m.name) p
+              WHERE m.type = 'table' AND p.name = 'content_hash';
+              SELECT 'DELETE FROM zzz_table_versions;'
+              FROM sqlite_master WHERE type = 'table' AND name = 'zzz_table_versions';" \
+              | sqlite3 "$1"
+          }
+
           VERSION=$(python -c "import sc_crawler; v=sc_crawler.__version_info__; print(f'{v[0]}.{v[1]}')")
           echo "Crawler version (major.minor) for CDN paths: $VERSION"
           echo "Comparing data hashes in S3 and local file to determine if we need to upload..."
@@ -163,8 +175,11 @@ jobs:
             sqlite3 $FILE "VACUUM;"
             DB_SIZE=$(stat -c%s $FILE)
             echo "Database size: $DB_SIZE bytes"
-            echo "Dumping schema and data to single file..."
-            sqlite3 $FILE .dump > sc-data-all.sql
+            echo "Dumping schema and data to single file, without content hashes..."
+            cp $FILE sc-data-all-public.db
+            empty_content_hashes sc-data-all-public.db
+            sqlite3 sc-data-all-public.db .dump > sc-data-all.sql
+            rm sc-data-all-public.db
             echo "Compressing dump..."
             xz -9ek -T0 sc-data-all.sql
             echo "Uploading dump to CDN bucket (versioned and latest)..."
@@ -195,6 +210,7 @@ jobs:
             --ignored inserted_at \
             --ignored updated_at \
             --ignored observed_at \
+            --ignored content_hash \
             --dump-tables benchmark \
             --dump-tables compliance_framework \
             --dump-tables country \
@@ -211,7 +227,8 @@ jobs:
           echo "Calculating hash for priceless database..."
           PRICELESS_HASH=$(sc-crawler hash --connection-string sqlite:///$FILE)
           echo "Priceless database hash: $PRICELESS_HASH"
-          echo "Dumping priceless database schema and data to single file..."
+          echo "Dumping priceless database schema and data to single file, without content hashes..."
+          empty_content_hashes $FILE
           sqlite3 $FILE .dump > sc-data-priceless.sql
           echo "Compressing priceless SQL dump..."
           xz -9ek -T0 sc-data-priceless.sql
