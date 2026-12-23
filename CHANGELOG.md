@@ -1,3 +1,36 @@
+## v0.13.1+20261223123901 (Dec 23, 2026)
+
+This is an automated release with 24 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/51298015812
+
+
+### server
+
+- Update: alicloud/ecs.e4.4xlarge
+- Update: alicloud/ecs.e4.small
+- Update: alicloud/ecs.ebmg8ae.64xlarge
+- Update: alicloud/ecs.ebmhfr6.20xlarge
+- Update: alicloud/ecs.g10ae.12xlarge
+- Update: alicloud/ecs.g10ae.16xlarge
+- Update: alicloud/ecs.g10ae.24xlarge
+- Update: alicloud/ecs.g10ae.2xlarge
+- Update: alicloud/ecs.g10ae.32xlarge
+- Update: alicloud/ecs.g10ae.4xlarge
+- Update: alicloud/ecs.g10ae.large
+- Update: alicloud/ecs.g10ae.xlarge
+- Update: alicloud/ecs.g6a.32xlarge
+- Update: alicloud/ecs.gn8t-8x.32xlarge
+- Update: alicloud/ecs.s6-c1m2.large
+- Update: alicloud/ecs.s6-c1m2.xlarge
+- Update: alicloud/ecs.s6-c1m4.large
+- Update: alicloud/ecs.t1.small
+- Update: alicloud/ecs.t6-c1m1.large
+- Update: alicloud/ecs.t6-c1m2.large
+- Update: alicloud/ecs.t6-c1m4.large
+- Update: upcloud/GPU-16xCPU-80GB-1xRTXPRO6000
+- Update: upcloud/GPU-32xCPU-160GB-2xRTXPRO6000
+- Update: upcloud/GPU-64xCPU-320GB-4xRTXPRO6000
+
 ## v0.13.1+20261223085752 (Dec 23, 2026)
 
 This is an automated release with 25 new/updated/deleted resources.
