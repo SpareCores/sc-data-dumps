@@ -11,7 +11,7 @@
   "display_name": "pg.x2m.8xlarge.2c",
   "description": "Dedicated High-availability Edition (64 vCPUs, 128 GiB RAM, ARM)",
   "family": "Dedicated",
-  "series": "pg.x2m",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 64,
   "memory_amount": 131072,

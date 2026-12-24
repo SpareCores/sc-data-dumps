@@ -9,7 +9,7 @@
   "display_name": "u7in-16tb.224xlarge",
   "description": "High memory [Intel processors] [Network and EBS optimized] Gen7 224xlarge",
   "family": "Memory Optimized",
-  "series": "u7in-16tb",
+  "series": "u7i",
   "vcpus": 896,
   "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",

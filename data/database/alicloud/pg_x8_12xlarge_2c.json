@@ -11,7 +11,7 @@
   "display_name": "pg.x8.12xlarge.2c",
   "description": "Dedicated High-availability Edition (96 vCPUs, 768 GiB RAM)",
   "family": "Dedicated",
-  "series": "pg.x8",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 96,
   "memory_amount": 786432,

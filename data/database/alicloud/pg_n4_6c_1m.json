@@ -11,7 +11,7 @@
   "display_name": "pg.n4.6c.1m",
   "description": "General Purpose Basic Edition (6 vCPUs, 24 GiB RAM)",
   "family": "General Purpose",
-  "series": "pg.n4",
+  "series": "Basic",
   "server_id": null,
   "vcpus": 6,
   "memory_amount": 24576,

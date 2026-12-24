@@ -9,7 +9,7 @@
   "display_name": "ct5p-hightpu-4t",
   "description": "208 vCPUs, 448 GB RAM, 4 Google TPUs",
   "family": "TPU Machines",
-  "series": "ct5p",
+  "series": "v5p",
   "vcpus": 208,
   "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",

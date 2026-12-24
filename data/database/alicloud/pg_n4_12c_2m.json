@@ -11,7 +11,7 @@
   "display_name": "pg.n4.12c.2m",
   "description": "General Purpose High-availability Edition (12 vCPUs, 48 GiB RAM)",
   "family": "General Purpose",
-  "series": "pg.n4",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 12,
   "memory_amount": 49152,

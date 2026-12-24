@@ -11,7 +11,7 @@
   "display_name": "pg.n4m.2c.2m",
   "description": "General Purpose High-availability Edition (2 vCPUs, 8 GiB RAM, ARM)",
   "family": "General Purpose",
-  "series": "pg.n4m",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 2,
   "memory_amount": 8192,

@@ -9,7 +9,7 @@
   "display_name": "u7i-12tb.224xlarge",
   "description": "High memory [Intel processors] Gen7 224xlarge",
   "family": "Memory Optimized",
-  "series": "u7i-12tb",
+  "series": "u7i",
   "vcpus": 896,
   "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",

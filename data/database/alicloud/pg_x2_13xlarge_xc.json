@@ -11,7 +11,7 @@
   "display_name": "pg.x2.13xlarge.xc",
   "description": "Dedicated Cluster Edition (104 vCPUs, 192 GiB RAM)",
   "family": "Dedicated",
-  "series": "pg.x2",
+  "series": "Cluster",
   "server_id": null,
   "vcpus": 104,
   "memory_amount": 196608,

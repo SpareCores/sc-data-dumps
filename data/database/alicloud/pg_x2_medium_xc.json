@@ -11,7 +11,7 @@
   "display_name": "pg.x2.medium.xc",
   "description": "Dedicated Cluster Edition (2 vCPUs, 4 GiB RAM)",
   "family": "Dedicated",
-  "series": "pg.x2",
+  "series": "Cluster",
   "server_id": null,
   "vcpus": 2,
   "memory_amount": 4096,

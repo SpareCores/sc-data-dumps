@@ -9,7 +9,7 @@
   "display_name": "ct6e-standard-4t",
   "description": "180 vCPUs, 720 GB RAM, 4 Google V6 lite TPUs",
   "family": "TPU Machines",
-  "series": "ct6e",
+  "series": "v6e",
   "vcpus": 180,
   "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",

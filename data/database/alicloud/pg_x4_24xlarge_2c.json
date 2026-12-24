@@ -11,7 +11,7 @@
   "display_name": "pg.x4.24xlarge.2c",
   "description": "Dedicated High-availability Edition (192 vCPUs, 768 GiB RAM)",
   "family": "Dedicated",
-  "series": "pg.x4",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 192,
   "memory_amount": 786432,

@@ -11,7 +11,7 @@
   "display_name": "pg.x2e.2xlarge.xc",
   "description": "Dedicated Cluster Edition (16 vCPUs, 32 GiB RAM, ARM)",
   "family": "Dedicated",
-  "series": "pg.x2e",
+  "series": "Cluster",
   "server_id": null,
   "vcpus": 16,
   "memory_amount": 32768,

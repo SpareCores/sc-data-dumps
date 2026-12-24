@@ -11,7 +11,7 @@
   "display_name": "pg.n8.2xlarge.1",
   "description": "General Purpose Basic Edition (16 vCPUs, 128 GiB RAM)",
   "family": "General Purpose",
-  "series": "pg.n8",
+  "series": "Basic",
   "server_id": null,
   "vcpus": 16,
   "memory_amount": 131072,

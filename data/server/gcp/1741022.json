@@ -9,7 +9,7 @@
   "display_name": "tpu7x-standard-1t",
   "description": "56 vCPUs, 248 GB RAM, 1 Google TPU",
   "family": "TPU Machines",
-  "series": "tpu7x",
+  "series": "v7x",
   "vcpus": 56,
   "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",

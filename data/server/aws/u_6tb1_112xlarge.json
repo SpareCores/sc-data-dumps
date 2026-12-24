@@ -9,7 +9,7 @@
   "display_name": "u-6tb1.112xlarge",
   "description": "High memory Gen1 112xlarge",
   "family": "Memory Optimized",
-  "series": "u-6tb1",
+  "series": "u-1",
   "vcpus": 448,
   "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",

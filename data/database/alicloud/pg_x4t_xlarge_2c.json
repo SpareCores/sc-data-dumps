@@ -11,7 +11,7 @@
   "display_name": "pg.x4t.xlarge.2c",
   "description": "Security Enhanced High-availability Edition (8 vCPUs, 32 GiB RAM)",
   "family": "Security Enhanced",
-  "series": "pg.x4t",
+  "series": "High-availability",
   "server_id": null,
   "vcpus": 8,
   "memory_amount": 32768,

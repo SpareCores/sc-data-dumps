@@ -9,7 +9,7 @@
   "display_name": "ct3-hightpu-4t",
   "description": "96 vCPUs, 340 GB RAM, 2 vNUMA nodes",
   "family": "TPU Machines",
-  "series": "ct3",
+  "series": "v3",
   "vcpus": 96,
   "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",

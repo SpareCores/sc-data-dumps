@@ -9,7 +9,7 @@
   "display_name": "trn2u.48xlarge",
   "description": "AWS Trainium Gen2 48xlarge",
   "family": "Accelerated Computing",
-  "series": "trn2u",
+  "series": "trn2",
   "vcpus": 192,
   "hypervisor": "NITRO",
   "cpu_allocation": "DEDICATED",

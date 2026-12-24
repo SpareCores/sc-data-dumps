@@ -9,7 +9,7 @@
   "display_name": "ct5l-hightpu-1t",
   "description": "24 vCPUs, 48 GB RAM, 1 Google TPUs",
   "family": "TPU Machines",
-  "series": "ct5l",
+  "series": "v5e",
   "vcpus": 24,
   "hypervisor": "KVM",
   "cpu_allocation": "DEDICATED",

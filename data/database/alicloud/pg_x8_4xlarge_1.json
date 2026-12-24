@@ -11,7 +11,7 @@
   "display_name": "pg.x8.4xlarge.1",
   "description": "Dedicated Basic Edition (32 vCPUs, 256 GiB RAM)",
   "family": "Dedicated",
-  "series": "pg.x8",
+  "series": "Basic",
   "server_id": null,
   "vcpus": 32,
   "memory_amount": 262144,
