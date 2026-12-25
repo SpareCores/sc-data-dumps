@@ -1,3 +1,15 @@
+## v0.13.1+20261226003106 (Dec 26, 2026)
+
+This is an automated release with 3 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/51850580387
+
+
+### server
+
+- Update: upcloud/GPU-12xCPU-240GB-1xH100
+- Update: vultr/vcg-l40s-16c-180g-48vram
+- Update: vultr/vcg-l40s-32c-375g-96vram
+
 ## v0.13.1+20261225205440 (Dec 25, 2026)
 
 This is an automated release with 13 new/updated/deleted resources.
