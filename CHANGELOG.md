@@ -1,3 +1,15 @@
+## v0.13.1+20261226192454 (Dec 26, 2026)
+
+This is an automated release with 3 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/51975395471
+
+
+### server
+
+- Update: vultr/vx1-c-64c-128g-3840s
+- Update: vultr/vx1-g-64c-256g-3840s
+- Update: vultr/vx1-m-64c-512g-3840s
+
 ## v0.13.1+20261226160618 (Dec 26, 2026)
 
 This is an automated release with 16 new/updated/deleted resources.
