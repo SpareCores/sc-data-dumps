@@ -5,8 +5,8 @@
   "api_reference": "pg.x8m.8xlarge.2c",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "instance_type": "pg.x8m.8xlarge.2c",
-    "category": "HighAvailability"
+    "category": "HighAvailability",
+    "instance_type": "pg.x8m.8xlarge.2c"
   },
   "display_name": "pg.x8m.8xlarge.2c",
   "description": "Dedicated High-availability Edition (64 vCPUs, 512 GiB RAM, ARM)",
