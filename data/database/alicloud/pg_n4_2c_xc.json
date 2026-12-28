@@ -5,8 +5,8 @@
   "api_reference": "pg.n4.2c.xc",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "category": "cluster",
-    "instance_type": "pg.n4.2c.xc"
+    "instance_type": "pg.n4.2c.xc",
+    "category": "cluster"
   },
   "display_name": "pg.n4.2c.xc",
   "description": "General Purpose Cluster Edition (2 vCPUs, 8 GiB RAM)",

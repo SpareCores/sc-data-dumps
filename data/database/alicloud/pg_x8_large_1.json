@@ -5,8 +5,8 @@
   "api_reference": "pg.x8.large.1",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "category": "Basic",
-    "instance_type": "pg.x8.large.1"
+    "instance_type": "pg.x8.large.1",
+    "category": "Basic"
   },
   "display_name": "pg.x8.large.1",
   "description": "Dedicated Basic Edition (4 vCPUs, 32 GiB RAM)",
