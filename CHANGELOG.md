@@ -1,3 +1,13 @@
+## v0.13.1+20261230122038 (Dec 30, 2026)
+
+This is an automated release with 1 new/updated/deleted resources.
+Job was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/52721278121
+
+
+### server
+
+- Update: upcloud/GPU-128xCPU-640GB-8xRTXPRO6000
+
 ## v0.13.1+20261230085004 (Dec 30, 2026)
 
 This is an automated release with 11 new/updated/deleted resources.
