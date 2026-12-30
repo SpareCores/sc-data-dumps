@@ -5,8 +5,8 @@
   "api_reference": "pg.x4t.large.2c",
   "api_reference_object": {
     "engine": "PostgreSQL",
-    "category": "HighAvailability",
-    "instance_type": "pg.x4t.large.2c"
+    "instance_type": "pg.x4t.large.2c",
+    "category": "HighAvailability"
   },
   "display_name": "pg.x4t.large.2c",
   "description": "Security Enhanced High-availability Edition (4 vCPUs, 16 GiB RAM)",
