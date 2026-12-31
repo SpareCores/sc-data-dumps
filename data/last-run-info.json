@@ -153,10 +153,10 @@
   ],
   "environment_variables": {
     "CRAWLER_VERSION": "0.13.1",
-    "NEWVERSION": "v0.13.1+20261231204015",
-    "NEWVERSIONDATE": "v0.13.1+20261231204015 (Dec 31, 2026)",
-    "CHANGESFOUND": "\\nThis is an automated release with 6 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/53008456829",
-    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/53008456829"
+    "NEWVERSION": "v0.13.1+20270101002038",
+    "NEWVERSIONDATE": "v0.13.1+20270101002038 (Jan 01, 2027)",
+    "CHANGESFOUND": "\\nThis is an automated release with 6 new/updated/deleted resources.\\nJob was run at https://github.com/SpareCores/sc-data-dumps/actions/runs/53038574093",
+    "GHARUNURL": "https://github.com/SpareCores/sc-data-dumps/actions/runs/53038574093"
   },
-  "timestamp": "2026-12-31T19:40:16Z"
+  "timestamp": "2026-12-31T23:20:38Z"
 }
