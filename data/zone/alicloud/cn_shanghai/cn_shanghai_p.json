@@ -1,0 +1,9 @@
+{
+  "vendor_id": "alicloud",
+  "region_id": "cn-shanghai",
+  "zone_id": "cn-shanghai-p",
+  "name": "Shanghai Zone P",
+  "api_reference": "cn-shanghai-p",
+  "display_name": "Shanghai Zone P",
+  "status": "ACTIVE"
+}
